@@ -174,7 +174,7 @@ namespace Fox.EdCore
                             fieldLabel.style.width = classInfo.LongestNamedVisibleFieldProperty.Name.Length * 8f;
                         }
 
-                        fieldElement.SetEnabled(propertyInfo.WritableInEditor);
+                        // fieldElement.SetEnabled(propertyInfo.WritableInEditor);
                         
                         visualInput.Add(fieldElement);
                     }
