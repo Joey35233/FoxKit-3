@@ -9,15 +9,15 @@ namespace Tpp.Effect
         public List<LightAnimKeyframe> ClearTracks;
         public List<LightAnimKeyframe> CloudyTracks;
         public List<LightAnimKeyframe> RainyTracks;
-        public List<LightAnimKeyframe> FoggyTracks;
         public List<LightAnimKeyframe> SandStomTracks;
+        public List<LightAnimKeyframe> FoggyTracks;
         enum WEATHER_TYPE : uint
         {
             Clear=0,
             Cloudy=1,
             Rainy=2,
-            Foggy=3,
-            SandStom=4,//[sic]
+            SandStom=3,//[sic]
+            Foggy=4,
         }
 
         /*
@@ -74,11 +74,11 @@ namespace Tpp.Effect
                     case WEATHER_TYPE.Rainy:
                         ret.RainyTracks = weatherTrack;
                         break;
-                    case WEATHER_TYPE.Foggy:
-                        ret.FoggyTracks = weatherTrack;
-                        break;
                     case WEATHER_TYPE.SandStom:
                         ret.SandStomTracks = weatherTrack;
+                        break;
+                    case WEATHER_TYPE.Foggy:
+                        ret.FoggyTracks = weatherTrack;
                         break;
                 }
             }
@@ -89,7 +89,7 @@ namespace Tpp.Effect
             
         struct LightAnimHeader
         {
-            uint Version;
+            internal uint Version;
 
             uint TotalSize;
 
@@ -130,13 +130,21 @@ namespace Tpp.Effect
             {
                 fixed (byte* data = fileData)
                 {
+                    if (fileData.Length < sizeof(LightAnimHeader))
+                        return ret;
+
                     LightAnimHeader* header = (LightAnimHeader*)data;
+
+                    if ((header->Version & 0x7FFFFFFF) != 0)
+                    {
+                        Debug.LogWarning($"Unsupported light animation data version {header->Version}.");
+                        return ret;
+                    }
 
                     LightAnimTrack* tracks = (LightAnimTrack*)(header + 1);
                     for (uint i = 0; i < header->WeatherCount; i++)
                     {
                         LightAnimTrack* track = tracks + i;
-                        
                         List<LightAnimKeyframe> weatherTrack = new();
 
                         LightAnimKeyframePacked* keyframes = (LightAnimKeyframePacked*)(data + track->DataOffset);
@@ -148,15 +156,14 @@ namespace Tpp.Effect
 
                             animKeyframe.Time = keyframe->Time;
 
-                            byte[] unpackedColor = BitConverter.GetBytes(keyframe->Color);
-                    
-                            animKeyframe.Color = new()
-                            {
-                                r = (float)unpackedColor[0]/0xFF,
-                                g = (float)unpackedColor[1]/0xFF,
-                                b = (float)unpackedColor[2]/0xFF,
-                                a = (float)unpackedColor[3]/0xFF,
-                            };
+                            // Packed RGBA8 with R in the low byte. TppLightFileConverter always writes A=255
+                            // and TppPointLightBody/TppSpotLightBody::UpdateAnimation only use RGB.
+                            Debug.Assert((keyframe->Color >> 24) == 0xFF);
+
+                            animKeyframe.Color = new Color(
+                                (float)(keyframe->Color & 0xFF) / 0xFF,
+                                (float)((keyframe->Color >> 8) & 0xFF) / 0xFF,
+                                (float)((keyframe->Color >> 16) & 0xFF) / 0xFF);
 
                             animKeyframe.Scale = keyframe->Scale;
                     
@@ -175,11 +182,11 @@ namespace Tpp.Effect
                             case WEATHER_TYPE.Rainy:
                                 ret.RainyTracks = weatherTrack;
                                 break;
-                            case WEATHER_TYPE.Foggy:
-                                ret.FoggyTracks = weatherTrack;
-                                break;
                             case WEATHER_TYPE.SandStom:
                                 ret.SandStomTracks = weatherTrack;
+                                break;
+                            case WEATHER_TYPE.Foggy:
+                                ret.FoggyTracks = weatherTrack;
                                 break;
                         }
                     }
@@ -192,6 +199,7 @@ namespace Tpp.Effect
     public struct LightAnimKeyframe
     {
         public uint Time;
+        [ColorUsage(showAlpha: false)]
         public Color Color;
         public float Scale;
     }
