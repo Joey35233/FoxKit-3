@@ -1,0 +1,375 @@
+.fox-tree {
+    --fox-browser-width: 290px;
+    --fox-properties-width: 310px;
+}
+
+.fox-tree.fox-browser-collapsed {
+    --fox-browser-width: 24px;
+}
+
+.fox-tree.fox-properties-collapsed {
+    --fox-properties-width: 24px;
+}
+
+.fox-tree > #graphContainer {
+    margin-left: var(--fox-browser-width);
+    margin-right: var(--fox-properties-width);
+}
+
+/* Port circles, node accents and browser swatches share a palette. */
+.fox-tree .System { --fox-accent: #999ba0; }
+.fox-tree .Shape { --fox-accent: #e69c39; }
+.fox-tree .Emit { --fox-accent: #acb6c4; }
+.fox-tree .Life { --fox-accent: #66b7dd; }
+.fox-tree .Material { --fox-accent: #cc8ead; }
+.fox-tree .Vector { --fox-accent: #dfc775; }
+.fox-tree .ProgramEffect { --fox-accent: #ae8dcc; }
+.fox-tree .Control { --fox-accent: #87b573; }
+
+.fox-tree .fox-node > #content-container {
+    border-top-color: var(--fox-accent);
+    border-top-width: 3px;
+    border-radius: 7px;
+}
+
+.fox-tree .fox-node #top-color-line-container,
+.fox-tree .fox-node .ge-node__icon,
+.fox-tree .fox-node #PolymorphicDropDown {
+    display: none;
+}
+
+.fox-tree .fox-node #title-icon-container,
+.fox-tree .fox-node .ge-editable-title-part__label-container,
+.fox-tree .fox-node .ge-node__title-container {
+    height: 28px;
+    min-height: 28px;
+    padding: 0 2px;
+    margin: 0;
+}
+
+.fox-tree .fox-node .ge-node__title,
+.fox-tree .fox-node .ge-node__cache-label {
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    font-size: 13px;
+    margin: 0 4px;
+}
+
+.fox-tree .fox-node #port-container {
+    flex-direction: column-reverse;
+    border-width: 0;
+    padding: 0 0 3px 0;
+}
+
+.fox-tree .fox-node #outputs, .fox-tree .fox-node #inputs {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    flex-grow: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.fox-tree .fox-node .ge-port {
+    --port-color: var(--fox-accent);
+    height: 19px;
+    min-height: 19px;
+    margin: 0;
+    padding: 0;
+}
+
+.fox-tree .fox-node .ge-port__connector-container {
+    height: 19px;
+    min-height: 19px;
+    padding: 0;
+}
+
+.fox-tree .fox-node .ge-port__connector {
+    width: 10px;
+    height: 10px;
+}
+
+.fox-tree .fox-node .ge-port__label {
+    font-size: 11px;
+    margin: 0 4px;
+}
+
+.fox-tree .fox-node .ge-node__node-options .unity-label,
+.fox-tree .fox-node .ge-node__node-options .unity-base-field__label {
+    font-size: 11px;
+    min-width: 0;
+}
+
+.fox-tree .ge-wire__wire-control {
+    --wire-width: 2;
+}
+
+.fox-tree .fox-variation {
+    height: 20px;
+    margin: 0;
+    padding: 0 4px;
+    background-color: var(--unity-colors-inspector_titlebar-background);
+    border-left-color: var(--fox-accent);
+    border-left-width: 3px;
+    font-size: 11px;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fox-tree .fox-texture {
+    width: 72px;
+    height: 72px;
+    align-self: center;
+    margin: 4px;
+}
+
+.fox-browser, .fox-properties {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background-color: var(--unity-colors-toolbar-background);
+    border-color: var(--unity-colors-toolbar-border);
+    font-size: 12px;
+}
+
+.fox-browser {
+    width: var(--fox-browser-width);
+    left: 0;
+    border-right-width: 1px;
+}
+
+.fox-properties {
+    width: var(--fox-properties-width);
+    right: 0;
+    border-left-width: 1px;
+}
+
+.fox-header, .fox-commands, .fox-columns {
+    flex-direction: row;
+}
+
+.fox-header {
+    height: 28px;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--unity-colors-inspector_titlebar-background);
+    border-bottom-width: 1px;
+    border-bottom-color: var(--unity-colors-toolbar-border);
+}
+
+.fox-header > Label {
+    -unity-font-style: bold;
+    padding-left: 7px;
+}
+
+.fox-header > Button {
+    width: 22px;
+    height: 22px;
+    font-size: 16px;
+    background-color: transparent;
+    border-width: 0;
+}
+
+.fox-browser ToolbarSearchField {
+    margin: 6px;
+    width: auto;
+    align-self: stretch;
+}
+
+.fox-columns {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-height: 0;
+    margin: 0 5px;
+}
+
+.fox-column {
+    background-color: var(--unity-colors-input_field-background);
+    border-color: var(--unity-colors-toolbar-border);
+    border-width: 1px;
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+}
+
+.fox-column.fox-base-column {
+    flex-grow: 0;
+    flex-basis: 116px;
+    margin-right: 3px;
+}
+
+.fox-column > Label {
+    background-color: var(--unity-colors-inspector_titlebar-background);
+    height: 21px;
+    padding-left: 5px;
+    -unity-text-align: middle-left;
+    -unity-font-style: bold;
+    margin: 0;
+}
+
+.fox-browser .fox-entry, .fox-browser .fox-group {
+    height: 21px;
+    min-height: 21px;
+    padding: 0 4px;
+    margin: 0;
+    background-color: transparent;
+    border-width: 0;
+    border-radius: 0;
+    -unity-text-align: middle-left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fox-browser .fox-group {
+    padding-left: 20px;
+}
+
+.fox-browser .fox-chip {
+    background-color: var(--fox-accent);
+    position: absolute;
+    left: 5px;
+    top: 6px;
+    width: 9px;
+    height: 9px;
+    border-radius: 2px;
+}
+
+.fox-browser .fox-entry:hover, .fox-browser .fox-group:hover {
+    background-color: var(--unity-colors-inspector_titlebar-background-hover);
+}
+
+.fox-browser .fox-group.fox-active, .fox-browser .fox-entry.fox-active {
+    background-color: var(--unity-colors-highlight-background);
+}
+
+.fox-selection {
+    margin: 5px;
+    height: 158px;
+    max-height: 33%;
+    border-width: 1px;
+    border-color: var(--unity-colors-toolbar-border);
+    background-color: var(--unity-colors-input_field-background);
+}
+
+.fox-selection > Label {
+    -unity-font-style: bold;
+    background-color: var(--unity-colors-inspector_titlebar-background);
+    margin: 0;
+    padding: 4px 6px;
+}
+
+.fox-selection ScrollView {
+    margin: 5px;
+}
+
+.fox-selection ScrollView Label {
+    white-space: normal;
+}
+
+.fox-commands {
+    padding: 3px;
+    border-top-width: 1px;
+    border-top-color: var(--unity-colors-toolbar-border);
+}
+
+.fox-commands > Button {
+    flex-grow: 1;
+    height: 22px;
+}
+
+.fox-browser-collapsed .fox-browser > ToolbarSearchField,
+.fox-browser-collapsed .fox-browser > .fox-columns,
+.fox-browser-collapsed .fox-browser > .fox-selection,
+.fox-browser-collapsed .fox-browser > .fox-commands,
+.fox-browser-collapsed .fox-browser .fox-header > Label,
+.fox-properties-collapsed .fox-properties > .fox-node-picker,
+.fox-properties-collapsed .fox-properties > .fox-parameters,
+.fox-properties-collapsed .fox-properties > Foldout,
+.fox-properties-collapsed .fox-properties .fox-header > Label {
+    display: none;
+}
+
+.fox-properties > Foldout > Toggle {
+    margin: 0;
+    padding: 0 5px;
+    height: 22px;
+    background-color: var(--unity-colors-inspector_titlebar-background);
+    -unity-text-align: middle-left;
+    -unity-font-style: bold;
+}
+
+.fox-properties > Foldout {
+    margin: 0;
+    max-height: 33%;
+}
+
+.fox-properties > Foldout > .unity-foldout__content {
+    margin: 0;
+}
+
+.fox-properties > Foldout ScrollView {
+    margin: 2px;
+}
+
+.fox-properties .fox-node-picker {
+    margin: 4px;
+}
+
+.fox-properties .fox-parameters {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-height: 0;
+}
+
+.fox-properties .unity-base-field__label {
+    min-width: 0;
+    font-size: 11px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.fox-properties .fox-parameter,
+.fox-properties .fox-array {
+    margin: 1px 5px;
+}
+
+.fox-properties .fox-array-label {
+    width: 36px;
+}
+
+.fox-properties .fox-parameter > .unity-base-field__label {
+    width: 48%;
+}
+
+.fox-properties .fox-vector {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.fox-properties .fox-vector > .unity-base-field__label {
+    width: auto;
+}
+
+.fox-properties .fox-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.fox-properties .fox-row > VisualElement,
+.fox-properties .fox-row > TextField {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+}
+
+.fox-properties .fox-row > Button {
+    width: 23px;
+    flex-grow: 0;
+}
+
+.fox-properties .fox-row .unity-base-field__label {
+    width: 74px;
+}

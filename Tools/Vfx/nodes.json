@@ -1,0 +1,2110 @@
+[
+    {
+        "name": "FxAddPoolVectorNode",
+        "description": "Reads a named vector pool. Use outputType to return the vector or derive a value from its length. Pool writes the matching vectorName.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "lengthClampMax", "type": "float"},
+            {"name": "lengthClampMaxAlphaOut", "type": "float"},
+            {"name": "lengthClampMin", "type": "float"},
+            {"name": "outputType", "type": "uint"},
+            {"name": "vectorName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxApplyRandomVectorNode",
+        "description": "Applies a particle’s random value to the input. Use randomGatherType and the seed to coordinate randomness across nodes.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxBulletLineProgramEffectNode",
+        "description": "Draws a moving line effect with a textured trail. Adjust its width, opacity over time, wind response and smoke separately.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "ProgramEffect"}],
+        "properties": [
+            {"name": "airResistanceRate", "type": "float"},
+            {"name": "alphaAnimationTime0", "type": "float"},
+            {"name": "alphaAnimationTime1", "type": "float"},
+            {"name": "alphaAnimationTime2", "type": "float"},
+            {"name": "alphaAnimationTime3", "type": "float"},
+            {"name": "alphaAnimationValue0", "type": "float"},
+            {"name": "alphaAnimationValue1", "type": "float"},
+            {"name": "alphaAnimationValue2", "type": "float"},
+            {"name": "alphaAnimationValue3", "type": "float"},
+            {"name": "0x2C62EB6A", "type": "float"},
+            {"name": "alphaRandomRange", "type": "float"},
+            {"name": "baseColor", "type": "Vector4"},
+            {"name": "blendType", "type": "uint"},
+            {"name": "cameraFadeInFar", "type": "float"},
+            {"name": "cameraFadeInNear", "type": "float"},
+            {"name": "cameraFadeOutFar", "type": "float"},
+            {"name": "cameraFadeOutNear", "type": "float"},
+            {"name": "distortionLength", "type": "float"},
+            {"name": "distortionMaxPixel", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "0xEEE69CCA", "type": "bool"},
+            {"name": "0xBE3BD61E", "type": "bool"},
+            {"name": "enableTailShrinkAnimation", "type": "bool"},
+            {"name": "0x39441A80", "type": "bool"},
+            {"name": "0x612D357A", "type": "uint"},
+            {"name": "lifeFrame", "type": "uint"},
+            {"name": "lineDetail", "type": "uint"},
+            {"name": "0x5FEFA472", "type": "uint"},
+            {"name": "0x3A9AC68E", "type": "float"},
+            {"name": "0x302CE9CF", "type": "bool"},
+            {"name": "lineOrbitType", "type": "uint"},
+            {"name": "lineType", "type": "uint"},
+            {"name": "lineUVWH", "type": "Vector4"},
+            {"name": "lineWidth", "type": "float"},
+            {"name": "lineWidthRandomRange", "type": "float"},
+            {"name": "luminance", "type": "float"},
+            {"name": "maskTextureFile", "type": "string"},
+            {"name": "maskTextureScrollDragCurve", "type": "float"},
+            {"name": "maskTextureScrollSpeed", "type": "float"},
+            {"name": "maskTextureScrollTime", "type": "float"},
+            {"name": "maxExposure", "type": "float"},
+            {"name": "maxLuminanceScale", "type": "float"},
+            {"name": "minExposure", "type": "float"},
+            {"name": "minLuminanceScale", "type": "float"},
+            {"name": "onlyGlobalWind", "type": "bool"},
+            {"name": "opaque", "type": "bool"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"},
+            {"name": "receiveName", "type": "string"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "shapeType", "type": "uint"},
+            {"name": "smokeScatterDirectionDragCurve", "type": "float"},
+            {"name": "smokeScatterDirectionOffsetRate", "type": "float"},
+            {"name": "smokeScatterSinCurveFrequency", "type": "float"},
+            {"name": "smokeScatterSinCurveStartRandom", "type": "bool"},
+            {"name": "smokeScatterSinCurveWidth", "type": "float"},
+            {"name": "smokeScatterSpeedRandomRange", "type": "float"},
+            {"name": "smokeScatterType", "type": "uint"},
+            {"name": "smokeScreenShaftDelayFrame", "type": "uint"},
+            {"name": "smokeScreenShaftRandomRange", "type": "float"},
+            {"name": "smokeScreenWidth", "type": "float"},
+            {"name": "smokeScreenWidthRandomRange", "type": "float"},
+            {"name": "sortOffset", "type": "float"},
+            {"name": "0x5E28DEE9", "type": "bool"},
+            {"name": "textureFile", "type": "string"},
+            {"name": "textureMappingType", "type": "uint"},
+            {"name": "textureRepeatLength", "type": "float"},
+            {"name": "0x1B7F9286", "type": "float"},
+            {"name": "0xF4DA0FEC", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxCameraAngleVectorNode",
+        "description": "Measures the viewing angle against the X, Y or Z axis, or all three. Enable localCoordinate to use the effect’s axes.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "calcMode", "type": "uint"},
+            {"name": "localCoordinate", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxCameraCorrectionMaterialNode",
+        "description": "Changes particle size and opacity with viewing angle. Tune the angle curves or the front, edge and back opacity settings.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "blendType", "type": "uint"},
+            {"name": "cameraAngleAlphaScale1", "type": "float"},
+            {"name": "cameraAngleAlphaScale2", "type": "float"},
+            {"name": "cameraAngleAlphaScale3", "type": "float"},
+            {"name": "cameraAngleAlphaScale4", "type": "float"},
+            {"name": "cameraAngleAlphaX1", "type": "float"},
+            {"name": "cameraAngleAlphaX2", "type": "float"},
+            {"name": "cameraAngleAlphaX3", "type": "float"},
+            {"name": "cameraAngleAlphaX4", "type": "float"},
+            {"name": "cameraAngleSizeScale1", "type": "float"},
+            {"name": "cameraAngleSizeScale2", "type": "float"},
+            {"name": "cameraAngleSizeScale3", "type": "float"},
+            {"name": "cameraAngleSizeScale4", "type": "float"},
+            {"name": "cameraAngleSizeX1", "type": "float"},
+            {"name": "cameraAngleSizeX2", "type": "float"},
+            {"name": "cameraAngleSizeX3", "type": "float"},
+            {"name": "cameraAngleSizeX4", "type": "float"},
+            {"name": "cameraNormalBackAlpha", "type": "float"},
+            {"name": "cameraNormalEdgeAlphaOffset", "type": "float"},
+            {"name": "cameraNormalExponentFactor", "type": "float"},
+            {"name": "cameraNormalFrontAlpha", "type": "float"},
+            {"name": "cameraZOffset", "type": "float"},
+            {"name": "luminance", "type": "float"},
+            {"name": "proceduralEmissionPower", "type": "float"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxCameraCorrectionVectorNode",
+        "description": "Adjusts the input relative to the camera. Use it before a position input to change how a particle appears from different viewing directions.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "attenuationTimeScale", "type": "float"},
+            {"name": "correctionType", "type": "uint"},
+            {"name": "positionOffsetLength", "type": "float"},
+            {"name": "rotateDirectionAxisEnablePriorityCut", "type": "bool"},
+            {"name": "rotateDirectionAxisScaleLookUp", "type": "float"},
+            {"name": "rotateDirectionAxisScaleSideTurned", "type": "float"},
+            {"name": "rotateDirectionMoveScaleSideMax", "type": "float"},
+            {"name": "rotateDirectionMoveScaleZMax", "type": "float"},
+            {"name": "rotateDirectionScaleBase", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxCameraFollowVectorNode",
+        "description": "Moves the input with the camera. Set cameraOffsetPos for an offset and enableRotateFollow to follow camera rotation.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "cameraOffsetPos", "type": "Vector4"},
+            {"name": "enableRotateFollow", "type": "bool"},
+            {"name": "0x849D3E0C", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxCenterDistRateVectorNode",
+        "description": "Scales selected components according to distance from the center. Set nearDist and farDist to define the transition between scales.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "enableVectorW", "type": "bool"},
+            {"name": "enableVectorX", "type": "bool"},
+            {"name": "enableVectorY", "type": "bool"},
+            {"name": "enableVectorZ", "type": "bool"},
+            {"name": "farDist", "type": "Vector4"},
+            {"name": "farScale", "type": "Vector4"},
+            {"name": "nearDist", "type": "Vector4"},
+            {"name": "nearScale", "type": "Vector4"},
+            {"name": "poolVectorName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxCenterScrollVectorNode",
+        "description": "Scrolls the input around a center within the specified range. A named pool can supply the rotation shift.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "enableRotationShiftPool", "type": "bool"},
+            {"name": "poolName", "type": "string"},
+            {"name": "range", "type": "Vector4"}
+        ]
+    },
+    {
+        "name": "FxCheckLightInterceptionVectorNode",
+        "description": "Checks how much of a light is blocked. Set rayNumber for sampling, fadeFrame to smooth changes and outputOnlyW to isolate W.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "debugDraw", "type": "bool"},
+            {"name": "fadeFrame", "type": "uint"},
+            {"name": "lightSize", "type": "float"},
+            {"name": "outputOnlyW", "type": "bool"},
+            {"name": "rayNumber", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxChildEmitVectorNode",
+        "description": "Legacy child effect controls. The TPP calculation copies the input through. It does not launch a child effect here.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "childEffectName", "type": "string"},
+            {"name": "createParticleTimeRate", "type": "float"},
+            {"name": "positionVectorName", "type": "string"},
+            {"name": "velocityVectorName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxCloneShapeNode",
+        "description": "Draws copies of the selected model. Supply position, size, rotation and color per particle. The model supplies its own materials.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "position", "type": "Vector"},
+            {"name": "size", "type": "Vector"},
+            {"name": "rot", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "enableAlbedoColorMask", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "modelFile", "type": "PathCode"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxCollisionCheckVectorNode",
+        "description": "Legacy collision query with named position and velocity vectors. TPP uses a pass-through calculation, so this node cannot provide a reliable hit result.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "0x9BFBFF91", "type": "string"},
+            {"name": "outMode", "type": "uint"},
+            {"name": "positionVectorName", "type": "string"},
+            {"name": "power", "type": "float"},
+            {"name": "velocityVectorName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxColorVectorNode",
+        "description": "Outputs a constant color. Connect it to a color input or multiply it by an animated vector to vary the tint over time.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "color", "type": "Vector4"}
+        ]
+    },
+    {
+        "name": "FxCompositionVectorNode",
+        "description": "Adds the second vector to the first, component by component. Use the second input masks to limit which components contribute.",
+        "title": "+",
+        "inputs": [
+            {"name": "first", "type": "Vector"},
+            {"name": "second", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "maskValue", "type": "float"},
+            {"name": "secondMaskW", "type": "bool"},
+            {"name": "secondMaskX", "type": "bool"},
+            {"name": "secondMaskY", "type": "bool"},
+            {"name": "secondMaskZ", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxConstLifeNode",
+        "description": "Keeps each particle alive for lifeFrame frames. Use RandomLife for different lifetimes across particles.",
+        "title": "Life",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Life"}],
+        "properties": [
+            {"name": "lifeFrame", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxConstNumEmitNode",
+        "description": "Supplies a fixed particle count to the emission chain. Use count to set the number of particles.",
+        "inputs": [{"name": "input", "type": "Emit"}],
+        "outputs": [{"name": "output", "type": "Emit"}],
+        "properties": [
+            {"name": "count", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxConstScaleVectorNode",
+        "description": "Multiplies the selected X, Y, Z and W components of the input by a constant scale.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "maskW", "type": "bool"},
+            {"name": "maskX", "type": "bool"},
+            {"name": "maskY", "type": "bool"},
+            {"name": "maskZ", "type": "bool"},
+            {"name": "scale", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxConstVectorNode",
+        "description": "Outputs a fixed vector. Choose vectorType to interpret the value as a vector, rotation or color. Use force to adjust its magnitude.",
+        "title": "Constant",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "force", "type": "float"},
+            {"name": "global", "type": "bool"},
+            {"name": "vector", "type": "Vector4"},
+            {"name": "vectorType", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxConstantMaterialNode",
+        "description": "Draws particles with a textured material and fixed luminance. Supports texture sheet animation, soft intersections and a scrolling texture.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "blendType", "type": "uint"},
+            {"name": "cameraFadeInFar", "type": "float"},
+            {"name": "cameraFadeInNear", "type": "float"},
+            {"name": "cameraNormalBackAlpha", "type": "float"},
+            {"name": "cameraNormalEdgeAlphaOffset", "type": "float"},
+            {"name": "cameraNormalExponentFactor", "type": "float"},
+            {"name": "cameraNormalFrontAlpha", "type": "float"},
+            {"name": "cameraZOffset", "type": "float"},
+            {"name": "luminance", "type": "float"},
+            {"name": "opaque", "type": "bool"},
+            {"name": "scrollRotate1Base", "type": "float"},
+            {"name": "scrollRotate1Random", "type": "float"},
+            {"name": "scrollRotate2Base", "type": "float"},
+            {"name": "scrollRotate2Random", "type": "float"},
+            {"name": "scrollTexRepeatX", "type": "float"},
+            {"name": "scrollTexRepeatY", "type": "float"},
+            {"name": "scrollTexScrollSpeed", "type": "float"},
+            {"name": "scrollTextureFile", "type": "string"},
+            {"name": "scrollTurbulanceSpeed", "type": "float"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureAnimeBlendFrame", "type": "float"},
+            {"name": "textureAnimeBlendHeight", "type": "uint"},
+            {"name": "textureAnimeBlendWidth", "type": "uint"},
+            {"name": "textureAnimeClamp", "type": "bool"},
+            {"name": "textureAnimeRandomStart", "type": "bool"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxDecalShapeNode",
+        "description": "Projects a texture onto a surface. Position, size and rotation define the projector. On collision surfaces, a positive reproject.x requests another projection.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "position", "type": "Vector"},
+            {"name": "size", "type": "Vector"},
+            {"name": "rot", "type": "Vector"},
+            {"name": "color", "type": "Vector"},
+            {"name": "reproject", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "baseSizeScale", "type": "float"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "checkCategoryChara", "type": "bool"},
+            {"name": "checkCategoryRecoil", "type": "bool"},
+            {"name": "debugDraw", "type": "bool"},
+            {"name": "enable", "type": "bool"},
+            {"name": "heightTextureFile", "type": "string"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "minLimitAngle", "type": "uint"},
+            {"name": "modelFile", "type": "PathCode"},
+            {"name": "nearClipScale", "type": "float"},
+            {"name": "normalTextureFile", "type": "string"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "projectionType", "type": "uint"},
+            {"name": "scaleOffsetX", "type": "float"},
+            {"name": "scaleOffsetZ", "type": "float"},
+            {"name": "screenSpace", "type": "bool"},
+            {"name": "shaderBindParameter", "type": "Vector4"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "sortOffset", "type": "float"},
+            {"name": "specularTextureFile", "type": "string"},
+            {"name": "textureFile", "type": "string"},
+            {"name": "useParticleMatrix", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxDelayNumEmitNode",
+        "description": "Emits a specified particle count after a delay. Randomize the delay to stagger the starts of otherwise identical effects.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Emit"}],
+        "properties": [
+            {"name": "delayFrame", "type": "uint"},
+            {"name": "delayFrameRandomRange", "type": "uint"},
+            {"name": "lifeFrame", "type": "uint"},
+            {"name": "num", "type": "uint"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxDistanceEmitVectorNode",
+        "description": "Adjusts the input for distance-based emission. Pair it with DistanceNumEmit to distribute particles along a moving path.",
+        "title": "DistanceCorrection",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "correctDistance", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxDistanceNumEmitNode",
+        "description": "Emits according to distance travelled. Set correctDistance to control spacing along a path.",
+        "inputs": [{"name": "input", "type": "Emit"}],
+        "outputs": [{"name": "output", "type": "Emit"}],
+        "properties": [
+            {"name": "correctDistance", "type": "float"},
+            {"name": "numOneDistanceBuffer", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxDistortionMaterialNode",
+        "description": "Offsets the scene behind a particle using a distortion texture. Set distortionMaxPixel to limit displacement on screen.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "distortionLength", "type": "float"},
+            {"name": "distortionMaxPixel", "type": "float"},
+            {"name": "softBlend", "type": "bool"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxDragTimeVectorNode",
+        "description": "Outputs a time value shaped by drag and scale. Drive motion with it to slow particles over time. The method selects the time calculation.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "drag", "type": "float"},
+            {"name": "method", "type": "uint"},
+            {"name": "scale", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxDynamicLuminanceMaterialNode",
+        "description": "Adjusts particle brightness as exposure changes. Use a luminance preset or set the low and high exposure scales.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "blendType", "type": "uint"},
+            {"name": "cameraFadeInFar", "type": "float"},
+            {"name": "cameraFadeInNear", "type": "float"},
+            {"name": "cameraZOffset", "type": "float"},
+            {"name": "enableLuminancePreset", "type": "bool"},
+            {"name": "luminancePresetName", "type": "string"},
+            {"name": "maxExposure", "type": "float"},
+            {"name": "maxLuminanceScale", "type": "float"},
+            {"name": "minExposure", "type": "float"},
+            {"name": "minLuminanceScale", "type": "float"},
+            {"name": "opaque", "type": "bool"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureAnimeBlendFrame", "type": "float"},
+            {"name": "textureAnimeBlendHeight", "type": "uint"},
+            {"name": "textureAnimeBlendWidth", "type": "uint"},
+            {"name": "textureAnimeClamp", "type": "bool"},
+            {"name": "textureAnimeRandomStart", "type": "bool"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxEffectTimeScaleVectorNode",
+        "description": "Scales the input between startScale and endScale using the effect clock. Useful for changing a whole effect together.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "endScale", "type": "float"},
+            {"name": "0xC7ABD8B2", "type": "uint"},
+            {"name": "startScale", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxFirstLoopOnlyEmitNode",
+        "description": "Passes emission on the first playback loop and suppresses it on subsequent loops. Use it for a one-time opening burst.",
+        "inputs": [{"name": "input", "type": "Emit"}],
+        "outputs": [{"name": "output", "type": "Emit"}],
+        "properties": []
+    },
+    {
+        "name": "FxGameTimeInterpolateVectorNode",
+        "description": "Varies the input over the in-game day. Set the time mask and output rate to control the transition. Reverse swaps the direction.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "maskTimeRate", "type": "float"},
+            {"name": "outputTimeRate", "type": "float"},
+            {"name": "reverse", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxGameTimeVectorNode",
+        "description": "Outputs the current in-game time of day in hours. Use it to drive lighting and other changes over the day.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": []
+    },
+    {
+        "name": "FxGraphEmitNode",
+        "description": "Uses a curve of times and values to control particle emission. Connect another emitter to supply the input count.",
+        "inputs": [{"name": "input", "type": "Emit"}],
+        "outputs": [{"name": "output", "type": "Emit"}],
+        "properties": [
+            {"name": "0xA4842DF8", "type": "float[]", "defaultCount": 1},
+            {"name": "0x69639E1F", "type": "float[]", "defaultCount": 1},
+            {"name": "0x9C1E8FBF", "type": "float[]", "defaultCount": 1},
+            {"name": "0x20ABC542", "type": "float[]", "defaultCount": 1},
+            {"name": "0x2DA33043", "type": "uint"},
+            {"name": "palusMode", "type": "bool"},
+            {"name": "times", "type": "float[]", "defaultCount": 1},
+            {"name": "values", "type": "float[]", "defaultCount": 1}
+        ]
+    },
+    {
+        "name": "FxInfinityLifeNode",
+        "description": "Keeps particles alive without a fixed frame limit. The input supplies the life chain and endParticleLifeType controls termination behavior.",
+        "inputs": [{"name": "input", "type": "Life"}],
+        "outputs": [{"name": "output", "type": "Life"}],
+        "properties": [
+            {"name": "endParticleLifeType", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxInputFilterVectorNode",
+        "description": "Passes the input on creation (0), after creation (1) or throughout particle life (2). Blocked particles output zero. firstLoopOnly also suppresses later loops.",
+        "title": "Filter",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "filterType", "type": "uint"},
+            {"name": "firstLoopOnly", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxInterpolateLineVectorNode",
+        "description": "Interpolates along the line from beginPosition to endPosition. Use receiveName to accept a runtime update.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "beginPosition", "type": "Vector4"},
+            {"name": "endPosition", "type": "Vector4"},
+            {"name": "receiveName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxIntervalProbabilityEmitNode",
+        "description": "Emits batches at a frame interval. Set the minimum and maximum count, probability, initial delay and duration. Use FirstLoopOnly for a single opening sequence.",
+        "title": "IntervalEmit",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Emit"}],
+        "properties": [
+            {"name": "delayFrame", "type": "uint"},
+            {"name": "delayFrameRandomRange", "type": "uint"},
+            {"name": "emitVersion", "type": "uint"},
+            {"name": "fadeOutPosition", "type": "float"},
+            {"name": "fadeOutReverse", "type": "bool"},
+            {"name": "intervalFrame", "type": "uint"},
+            {"name": "lifeFrame", "type": "uint"},
+            {"name": "lifeRandomRangeFrame", "type": "uint"},
+            {"name": "numMax", "type": "uint"},
+            {"name": "numMin", "type": "uint"},
+            {"name": "probability", "type": "float"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"},
+            {"name": "receiveName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxKeyframeVectorNode",
+        "description": "Samples X, Y, Z and W curves independently. timeRatio selects the clock. operatorMethod combines each curve with the input or uses input components as sample times.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "keyframeMethod", "type": "uint"},
+            {"name": "numW", "type": "uint"},
+            {"name": "numX", "type": "uint"},
+            {"name": "numY", "type": "uint"},
+            {"name": "numZ", "type": "uint"},
+            {"name": "operatorMethod", "type": "uint"},
+            {"name": "timeRatio", "type": "uint"},
+            {"name": "wTimes", "type": "float[]", "defaultCount": 1},
+            {"name": "wValues", "type": "float[]", "defaultCount": 1},
+            {"name": "xTimes", "type": "float[]", "defaultCount": 1},
+            {"name": "xValues", "type": "float[]", "defaultCount": 1},
+            {"name": "yTimes", "type": "float[]", "defaultCount": 1},
+            {"name": "yValues", "type": "float[]", "defaultCount": 1},
+            {"name": "zTimes", "type": "float[]", "defaultCount": 1},
+            {"name": "zValues", "type": "float[]", "defaultCount": 1}
+        ]
+    },
+    {
+        "name": "FxLightInfluenceMaterialNode",
+        "description": "Shades a texture with ambient, directional and point lighting. Adjust each contribution or enable shadow map reception.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "ambientRate", "type": "float"},
+            {"name": "cameraFadeInFar", "type": "float"},
+            {"name": "cameraFadeInNear", "type": "float"},
+            {"name": "cameraZOffset", "type": "float"},
+            {"name": "directionalLightRate", "type": "float"},
+            {"name": "opaque", "type": "bool"},
+            {"name": "pointLightRate", "type": "float"},
+            {"name": "receiveShadowMap", "type": "bool"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "softBlend", "type": "bool"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureAnimeBlend", "type": "bool"},
+            {"name": "textureAnimeBlendFrame", "type": "float"},
+            {"name": "textureAnimeBlendHeight", "type": "uint"},
+            {"name": "textureAnimeBlendWidth", "type": "uint"},
+            {"name": "textureAnimeClamp", "type": "bool"},
+            {"name": "textureAnimeRandomStart", "type": "bool"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxLightVectorNode",
+        "description": "Outputs a light direction or its alignment with the camera’s Z axis. Use reverse to flip the result.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "dotCameraAxisZ", "type": "bool"},
+            {"name": "global", "type": "bool"},
+            {"name": "reverse", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxLineShapeNode",
+        "description": "Draws a textured line between startPosition and endPosition. Set width on the node and supply UV coordinates and color per particle.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "material", "type": "Material"},
+            {"name": "startPosition", "type": "Vector"},
+            {"name": "endPosition", "type": "Vector"},
+            {"name": "uv", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "ignoreCallScaling", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "sortMode", "type": "uint"},
+            {"name": "sortOffset", "type": "float"},
+            {"name": "width", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxLocusBladeShapeNode",
+        "description": "Sweeps a trail between two moving endpoints. Feed one edge into beginPosition and the other into endPosition. trailLength controls the length of the sweep.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "beginPosition", "type": "Vector"},
+            {"name": "endPosition", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "color", "type": "Vector4"},
+            {"name": "distortion", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "moduleName", "type": "string"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "swelling", "type": "float"},
+            {"name": "trailLength", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxLodVectorNode",
+        "description": "Interpolates between near and far output values as the effect’s level of detail changes. Use it to reduce detail at a distance.",
+        "title": "LodVector",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "lodAreaRadiusSize", "type": "float"},
+            {"name": "lodFarOutValue", "type": "float"},
+            {"name": "lodLevelFar", "type": "float"},
+            {"name": "lodLevelNear", "type": "float"},
+            {"name": "lodNearOutValue", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxModelPrimitiveShapeNode",
+        "description": "Draws model geometry with the connected effect material. Optionally use the model’s vertex colors, override UVs or change face culling.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "material", "type": "Material"},
+            {"name": "position", "type": "Vector"},
+            {"name": "size", "type": "Vector"},
+            {"name": "rot", "type": "Vector"},
+            {"name": "uv", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "cullFace", "type": "bool"},
+            {"name": "enable", "type": "bool"},
+            {"name": "enableModelVertexColor", "type": "bool"},
+            {"name": "enableUVPort", "type": "bool"},
+            {"name": "invertFace", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "modelFile", "type": "PathCode"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "polygonSort", "type": "bool"},
+            {"name": "sortOffset", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxModelShapeNode",
+        "description": "Places a model per particle with position, size, rotation and color. Use the near and far sizes to control its level of detail.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "position", "type": "Vector"},
+            {"name": "size", "type": "Vector"},
+            {"name": "rot", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "lodFarSize", "type": "float"},
+            {"name": "lodNearSize", "type": "float"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "modelFile", "type": "PathCode"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxModuleGraph",
+        "description": "Collects shapes, program effects and controls into one effect. Set its name, playback mode, duration and bounds here. Multiple branches can connect to Effects.",
+        "title": "Root",
+        "inputs": [{"name": "Effects", "type": "Effect"}],
+        "outputs": [],
+        "properties": [
+            {"name": "allFrame", "type": "uint"},
+            {"name": "boundingBoxOffsetPos", "type": "Vector4"},
+            {"name": "boundingBoxSize", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "FxBoundingBoxType"},
+            {"name": "debugInfo", "type": "bool"},
+            {"name": "effectName", "type": "StrCode"},
+            {"name": "executionPriorityType", "type": "FxExecutionPriorityType"},
+            {"name": "fadeInEndFrame", "type": "uint"},
+            {"name": "fadeOutStartFrame", "type": "uint"},
+            {"name": "playMode", "type": "FxPlayModeType"},
+            {"name": "updateType", "type": "FxUpdateType"}
+        ]
+    },
+    {
+        "name": "FxMultipleVectorNode",
+        "description": "Reads a list of vectors or transforms from a named signal. vectorType selects which part to use. defaultVectors supplies fallback values.",
+        "title": "MultipleConstant",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "defaultVectors", "type": "Vector4[]", "defaultCount": 1},
+            {"name": "global", "type": "bool"},
+            {"name": "receiveName", "type": "string"},
+            {"name": "vectorType", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxMultiplyVectorNode",
+        "description": "Multiplies corresponding components of two vectors. Use the second input masks to control which components affect the result.",
+        "title": "x",
+        "inputs": [
+            {"name": "first", "type": "Vector"},
+            {"name": "second", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "maskValue", "type": "float"},
+            {"name": "secondMaskW", "type": "bool"},
+            {"name": "secondMaskX", "type": "bool"},
+            {"name": "secondMaskY", "type": "bool"},
+            {"name": "secondMaskZ", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxNumLodEmitNode",
+        "description": "Adjusts the incoming particle count by camera distance, projected area or priority level. Enable inverse to reverse the selection.",
+        "inputs": [{"name": "input", "type": "Emit"}],
+        "outputs": [{"name": "output", "type": "Emit"}],
+        "properties": [
+            {"name": "inverse", "type": "bool"},
+            {"name": "lodAreaFarSize", "type": "float"},
+            {"name": "lodAreaNearSize", "type": "float"},
+            {"name": "lodAreaRadiusSize", "type": "float"},
+            {"name": "lodCutRate", "type": "float"},
+            {"name": "lodDistance", "type": "float"},
+            {"name": "lodPriorityLevel", "type": "uint"},
+            {"name": "lodType", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxOldVersionMaterialNode",
+        "description": "Legacy material with explicit light color, temperature and luminous flux. Its shader numbers belong to this older material.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "blendMode", "type": "uint"},
+            {"name": "luminousColor", "type": "Vector4"},
+            {"name": "luminousColorDeflection", "type": "float"},
+            {"name": "luminousLumen", "type": "float"},
+            {"name": "luminousTemperature", "type": "float"},
+            {"name": "materialParameters", "type": "Vector4[]", "defaultCount": 1},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "softBlend", "type": "bool"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxOrientationAnimeVectorNode",
+        "description": "Animates orientation over animationCycleFrame frames. Choose Euler angles or quaternion rotation and decide whether to sample the input continuously or at creation.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "animationCycleFrame", "type": "uint"},
+            {"name": "animationType", "type": "uint"},
+            {"name": "endAngle", "type": "Vector4"},
+            {"name": "endRot", "type": "Vector4"},
+            {"name": "0xCF8619C3", "type": "bool"},
+            {"name": "rotateType", "type": "uint"},
+            {"name": "startAngle", "type": "Vector4"},
+            {"name": "startRot", "type": "Vector4"}
+        ]
+    },
+    {
+        "name": "FxOrientationVectorNode",
+        "description": "Adjusts the input orientation using angleX, angleY and angleZ. calculateType changes how the rotation is constructed.",
+        "title": "Orient",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "angleX", "type": "float"},
+            {"name": "angleY", "type": "float"},
+            {"name": "angleZ", "type": "float"},
+            {"name": "calculateType", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxOscillateVector2Node",
+        "description": "Produces a periodic vector from the frequency and time inputs. Set periodicity to control the repeating cycle.",
+        "title": "Oscillate2",
+        "inputs": [
+            {"name": "frequency", "type": "Vector"},
+            {"name": "time", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "periodicity", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxOscillateVectorNode",
+        "description": "Oscillates with the supplied time and phase. Adjust frequency and amplitude or randomize the motion per particle.",
+        "title": "Osc",
+        "inputs": [
+            {"name": "time", "type": "Vector"},
+            {"name": "phase", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "amplitude", "type": "Vector4"},
+            {"name": "frequency", "type": "float"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"},
+            {"name": "randomize", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxPlaneRotShapeNode",
+        "description": "Draws an oriented textured plane. Use rot to animate its rotation and axisFix to control alignment. centerU and centerV set the pivot.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "material", "type": "Material"},
+            {"name": "position", "type": "Vector"},
+            {"name": "size", "type": "Vector"},
+            {"name": "rot", "type": "Vector"},
+            {"name": "uv", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "axisFix", "type": "uint"},
+            {"name": "axisFixParticleDirectionPoolName", "type": "string"},
+            {"name": "baseRot", "type": "Vector4"},
+            {"name": "baseSizeScale", "type": "float"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "centerU", "type": "float"},
+            {"name": "centerV", "type": "float"},
+            {"name": "cullFace", "type": "bool"},
+            {"name": "enable", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "rotGlobal", "type": "bool"},
+            {"name": "rotateOrderType", "type": "uint"},
+            {"name": "sortMode", "type": "uint"},
+            {"name": "sortOffset", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxPlaneShapeNode",
+        "description": "Draws a textured plane with a fixed alignment. Supply position, size, UV coordinates and color. Use PlaneRot for a rotation input.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "material", "type": "Material"},
+            {"name": "position", "type": "Vector"},
+            {"name": "size", "type": "Vector"},
+            {"name": "uv", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "axisFix", "type": "uint"},
+            {"name": "baseSizeScale", "type": "float"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "centerU", "type": "float"},
+            {"name": "centerV", "type": "float"},
+            {"name": "cullFace", "type": "bool"},
+            {"name": "enable", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "planeRot", "type": "Vector4"},
+            {"name": "rotGlobal", "type": "bool"},
+            {"name": "sortMode", "type": "uint"},
+            {"name": "sortOffset", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxPointLightShapeNode",
+        "description": "Emits light in all directions.\nposition.xyz sets the center.\ncolor.rgb tints the light.\nincandescence.x sets temperature (K), Y sets temperature deflection and Z sets intensity.\nrange.x sets the inner radius and Y sets the outer radius.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "position", "type": "Vector"},
+            {"name": "color", "type": "Vector"},
+            {"name": "incandescence", "type": "Vector"},
+            {"name": "range", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "bounceEnable", "type": "bool"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "castShadow", "type": "bool"},
+            {"name": "dimmer", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "enableLightArea", "type": "bool"},
+            {"name": "hasSpecular", "type": "bool"},
+            {"name": "lightAreaRotQuat", "type": "Vector4"},
+            {"name": "lightAreaScale", "type": "Vector4"},
+            {"name": "lightAreaTranslation", "type": "Vector4"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "lodFadeType", "type": "uint"},
+            {"name": "lodFarSize", "type": "float"},
+            {"name": "lodNearSize", "type": "float"},
+            {"name": "lodRadiusLevel", "type": "uint"},
+            {"name": "lodShadowDrawRate", "type": "float"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "receiveName", "type": "string"},
+            {"name": "shadowBias", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxPointLightShapeNodeOld",
+        "description": "Deprecated. This node does nothing in TPP or Ground Zeroes. Use PointLight for new lights.\nposition is inferred. The roles of unknown0 and unknown1 are unresolved.",
+        "title": "PointLightOld",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "position", "type": "Vector"},
+            {"name": "unknown0", "type": "Vector"},
+            {"name": "unknown1", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "shadowEnable", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxPoolVectorNode",
+        "description": "Stores the input in a named vector pool. Use the same vectorName on AddPool to read it elsewhere in the effect.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "addPool", "type": "bool"},
+            {"name": "cameraCoordinate", "type": "bool"},
+            {"name": "vectorName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxRandomGenerateVectorNode",
+        "description": "Generates a random vector within the minimum and maximum bounds and combines it with the input. Set the seed to coordinate random choices.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "force", "type": "float"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"},
+            {"name": "randomMax", "type": "Vector4"},
+            {"name": "randomMin", "type": "Vector4"},
+            {"name": "vectorType", "type": "uint"},
+            {"name": "xySquere", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxRandomLifeNode",
+        "description": "Varies particle lifetime using baseLifeFrame and randomFrameRange. Use the seed to repeat or coordinate the variation.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Life"}],
+        "properties": [
+            {"name": "baseLifeFrame", "type": "uint"},
+            {"name": "randomFrameRange", "type": "uint"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxRandomVectorNode",
+        "description": "Generates a vector between randomMin and randomMax. Use vectorType for vectors, rotations or colors and force for magnitude.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "force", "type": "float"},
+            {"name": "global", "type": "bool"},
+            {"name": "globalEvaluateRealTimeRootRotate", "type": "bool"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"},
+            {"name": "randomMax", "type": "Vector4"},
+            {"name": "randomMin", "type": "Vector4"},
+            {"name": "vectorType", "type": "uint"},
+            {"name": "xySquere", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxReceiveLifeNode",
+        "description": "Reads particle lifetime from a named runtime signal. The default base and random frame range apply when no value is supplied.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Life"}],
+        "properties": [
+            {"name": "defaultBaseLifeFrame", "type": "uint"},
+            {"name": "defaultRandomFrameRange", "type": "uint"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"},
+            {"name": "receiveName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxReceiveNumEmitNode",
+        "description": "Receives particle emission requests through receiveName. numParticleBuffer sets the capacity for incoming particles.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Emit"}],
+        "properties": [
+            {"name": "numParticleBuffer", "type": "uint"},
+            {"name": "receiveName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxReceiveVectorNode",
+        "description": "Reads a named runtime vector. Select the components to receive and supply defaultVector for fallback values.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "0x9485498D", "type": "bool"},
+            {"name": "defaultVector", "type": "Vector4"},
+            {"name": "force", "type": "float"},
+            {"name": "global", "type": "bool"},
+            {"name": "invertCameraCoordinate", "type": "bool"},
+            {"name": "receiveMaskW", "type": "bool"},
+            {"name": "receiveMaskX", "type": "bool"},
+            {"name": "receiveMaskY", "type": "bool"},
+            {"name": "receiveMaskZ", "type": "bool"},
+            {"name": "receiveName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxRibbonShapeNode",
+        "description": "Joins particle positions into a textured strip. width controls the strip across its length. Choose linear or spline interpolation and adjust the UV mapping.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "material", "type": "Material"},
+            {"name": "position", "type": "Vector"},
+            {"name": "width", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "0x36733712", "type": "bool"},
+            {"name": "interpolateDetail", "type": "uint"},
+            {"name": "interpolateType", "type": "uint"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "sortOffset", "type": "float"},
+            {"name": "tailAlphaZero", "type": "bool"},
+            {"name": "uMappingOffset", "type": "float"},
+            {"name": "uMappingScale", "type": "float"},
+            {"name": "uScrollSpeedScale", "type": "float"},
+            {"name": "vMappingIncrementRate", "type": "float"},
+            {"name": "vMappingOffset", "type": "float"},
+            {"name": "vMappingScale", "type": "float"},
+            {"name": "vScrollSpeedScale", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxRopeLineShapeNode",
+        "description": "Builds a line through start, middle and end positions with a separate width at each point. Enable spline for a curved path.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "material", "type": "Material"},
+            {"name": "startPosition", "type": "Vector"},
+            {"name": "middlePosition", "type": "Vector"},
+            {"name": "endPosition", "type": "Vector"},
+            {"name": "startWidth", "type": "Vector"},
+            {"name": "middleWidth", "type": "Vector"},
+            {"name": "endWidth", "type": "Vector"},
+            {"name": "uv", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "centerU", "type": "float"},
+            {"name": "centerV", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "polygonDensity", "type": "uint"},
+            {"name": "sortOffset", "type": "float"},
+            {"name": "spline", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxScrollAnimationMaterialNode",
+        "description": "Scrolls and rotates a second texture over the base image. Adjust repetition, speed and turbulence to animate the material.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "blendType", "type": "uint"},
+            {"name": "cameraFadeInFar", "type": "float"},
+            {"name": "cameraFadeInNear", "type": "float"},
+            {"name": "cameraZOffset", "type": "float"},
+            {"name": "luminance", "type": "float"},
+            {"name": "maxExposure", "type": "float"},
+            {"name": "maxLuminanceScale", "type": "float"},
+            {"name": "minExposure", "type": "float"},
+            {"name": "minLuminanceScale", "type": "float"},
+            {"name": "scrollRotate1Base", "type": "float"},
+            {"name": "scrollRotate1Random", "type": "float"},
+            {"name": "scrollRotate2Base", "type": "float"},
+            {"name": "scrollRotate2Random", "type": "float"},
+            {"name": "scrollTexRepeatX", "type": "float"},
+            {"name": "scrollTexRepeatY", "type": "float"},
+            {"name": "scrollTexScrollSpeed", "type": "float"},
+            {"name": "scrollTextureFile", "type": "string"},
+            {"name": "scrollTurbulanceSpeed", "type": "float"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureFile", "type": "string"},
+            {"name": "textureRotateZAngle", "type": "float"},
+            {"name": "textureUVHeight", "type": "float"},
+            {"name": "textureUVWidth", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxSoundCallProgramEffectNode",
+        "description": "Plays a sound event for the effect. Set start and stop events, fade duration, curve and distance behavior here.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "ProgramEffect"}],
+        "properties": [
+            {"name": "enable", "type": "bool"},
+            {"name": "enableFadeOut", "type": "bool"},
+            {"name": "enableLod", "type": "bool"},
+            {"name": "enableMultiSourceMode", "type": "bool"},
+            {"name": "enableRangeDelayMode", "type": "bool"},
+            {"name": "enableReferenceParticleHeadPosition", "type": "bool"},
+            {"name": "0x119432AD", "type": "bool"},
+            {"name": "0x6F15D5A0", "type": "bool"},
+            {"name": "fadeOutCurveType", "type": "uint"},
+            {"name": "fadeOutTimeSecond", "type": "float"},
+            {"name": "lodDistance", "type": "float"},
+            {"name": "signalName", "type": "string"},
+            {"name": "soundEvent", "type": "string"},
+            {"name": "soundStop", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxSoundCallShapeNode",
+        "description": "Places a sound source at each emitted position. Set the default sound event and signal name to control playback.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "position", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "signalName", "type": "string"},
+            {"name": "soundDefaultEventName", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxSpotLightShapeNode",
+        "description": "Projects light along the rotated axis.\nconeAngle.x and Y set full umbra and penumbra angles in degrees.\ncolor.rgb sets the tint and W sets intensity at 6500 K.\nSet innerRange and outerRange in Properties.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "position", "type": "Vector"},
+            {"name": "rot", "type": "Vector"},
+            {"name": "coneAngle", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "attenuationExponent", "type": "float"},
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "castShadow", "type": "bool"},
+            {"name": "dimmer", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "enableIrradiantionPoint", "type": "bool"},
+            {"name": "enableLightArea", "type": "bool"},
+            {"name": "hasSpecular", "type": "bool"},
+            {"name": "innerRange", "type": "float"},
+            {"name": "irradiantionOffset", "type": "float"},
+            {"name": "lightAreaRotQuat", "type": "Vector4"},
+            {"name": "lightAreaScale", "type": "Vector4"},
+            {"name": "lightAreaTranslation", "type": "Vector4"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "lodFadeType", "type": "uint"},
+            {"name": "lodFarSize", "type": "float"},
+            {"name": "lodNearSize", "type": "float"},
+            {"name": "lodRadiusLevel", "type": "uint"},
+            {"name": "lodShadowDrawRate", "type": "float"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "outerRange", "type": "float"},
+            {"name": "projectionMaskTextureFile", "type": "string"},
+            {"name": "receiveName", "type": "string"},
+            {"name": "shadowAttenuationExponent", "type": "float"},
+            {"name": "shadowBias", "type": "float"},
+            {"name": "shadowPenumbraAngleScale", "type": "float"},
+            {"name": "shadowUmbraAngleScale", "type": "float"},
+            {"name": "viewBias", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxSpreadVectorNode",
+        "description": "Spreads directions within a cone. Adjust elevation, rangeAngle, force and random range. Use outerRangeOnly to limit directions to the rim.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "elevation", "type": "float"},
+            {"name": "force", "type": "float"},
+            {"name": "forceRandomRange", "type": "float"},
+            {"name": "forceType", "type": "uint"},
+            {"name": "global", "type": "bool"},
+            {"name": "outerIsUniformInterval", "type": "bool"},
+            {"name": "outerRangeOnly", "type": "bool"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"},
+            {"name": "rangeAngle", "type": "float"},
+            {"name": "spreadRot", "type": "Vector4"}
+        ]
+    },
+    {
+        "name": "FxSprite2DShapeNode",
+        "description": "Draws a screen-space sprite. Set the base resolution, texture, pivot and draw priority. Supply position, size, UV coordinates and color.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "position", "type": "Vector"},
+            {"name": "size", "type": "Vector"},
+            {"name": "uv", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "baseResolutionHeight", "type": "uint"},
+            {"name": "baseResolutionWidth", "type": "uint"},
+            {"name": "blendMode", "type": "uint"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "centerU", "type": "float"},
+            {"name": "centerV", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "frontMostDraw", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "priority", "type": "uint"},
+            {"name": "0x55389195", "type": "bool"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "FxSpriteRotShapeNode",
+        "description": "Draws a camera-facing sprite with a rotation input. Adjust the pivot with centerU and centerV or align rotation to particle motion.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "material", "type": "Material"},
+            {"name": "position", "type": "Vector"},
+            {"name": "size", "type": "Vector"},
+            {"name": "rot", "type": "Vector"},
+            {"name": "uv", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "centerU", "type": "float"},
+            {"name": "centerV", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "ignoreCallScaling", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "ritchParticle", "type": "bool"},
+            {"name": "rotationByParticleDirection", "type": "bool"},
+            {"name": "sortMode", "type": "uint"},
+            {"name": "sortOffset", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxSpriteShapeNode",
+        "description": "Draws a camera-facing sprite. Connect a material, then supply position, size, UV coordinates and color. Use SpriteRot to add rotation.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "material", "type": "Material"},
+            {"name": "position", "type": "Vector"},
+            {"name": "size", "type": "Vector"},
+            {"name": "uv", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "centerU", "type": "float"},
+            {"name": "centerV", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "ignoreCallScaling", "type": "bool"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "sortMode", "type": "uint"},
+            {"name": "sortOffset", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxSubtractionVectorNode",
+        "description": "Subtracts the second vector from the first, component by component. Use the second input masks to limit the subtraction.",
+        "title": "-",
+        "inputs": [
+            {"name": "first", "type": "Vector"},
+            {"name": "second", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "maskValue", "type": "float"},
+            {"name": "secondMaskW", "type": "bool"},
+            {"name": "secondMaskX", "type": "bool"},
+            {"name": "secondMaskY", "type": "bool"},
+            {"name": "secondMaskZ", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxTimeCircleVectorNode",
+        "description": "Outputs a repeating time cycle. Set circleCycle to control how often the cycle repeats.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "circleCycle", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxTimeCurveVectorNode",
+        "description": "Legacy time curve. TPP installs an empty calculation for this node. Use Keyframe to animate a vector with curves.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "0x7482C030", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxTimeScaleVectorNode",
+        "description": "Changes the input scale over a particle’s lifetime. Set the start and end scales and choose which components to affect.",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "endScale", "type": "float"},
+            {"name": "maskW", "type": "bool"},
+            {"name": "maskX", "type": "bool"},
+            {"name": "maskY", "type": "bool"},
+            {"name": "maskZ", "type": "bool"},
+            {"name": "startScale", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxTrailShapeNode",
+        "description": "Builds a textured trail behind a moving particle. Adjust tail length, drag, attenuation and texture mapping to shape the trail.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "material", "type": "Material"},
+            {"name": "position", "type": "Vector"},
+            {"name": "size", "type": "Vector"},
+            {"name": "uv", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "alphaExpandingScale", "type": "float"},
+            {"name": "alphaInverse", "type": "bool"},
+            {"name": "alphaPosition", "type": "float"},
+            {"name": "attenuationLengthMax", "type": "float"},
+            {"name": "attenuationLengthMin", "type": "float"},
+            {"name": "attenuationMode", "type": "uint"},
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "baseSizeScale", "type": "float"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "interpolationMode", "type": "uint"},
+            {"name": "0x612D357A", "type": "uint"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "mappingFrameRatio", "type": "uint"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "shapeDrag", "type": "bool"},
+            {"name": "sortOffset", "type": "float"},
+            {"name": "0xC156B9A0", "type": "bool"},
+            {"name": "textureMapping", "type": "uint"},
+            {"name": "trailTailNum", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxUVAnimeIntervalVectorNode",
+        "description": "Steps through a texture sheet. Set the grid dimensions and frame interval, then choose whether to clamp, flip or randomize the starting tile.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "animationFrame", "type": "float"},
+            {"name": "clamp", "type": "bool"},
+            {"name": "divisionHeightGrid", "type": "uint"},
+            {"name": "divisionWidthGrid", "type": "uint"},
+            {"name": "flipU", "type": "bool"},
+            {"name": "flipV", "type": "bool"},
+            {"name": "randomFlipU", "type": "bool"},
+            {"name": "randomFlipV", "type": "bool"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"},
+            {"name": "randomStart", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxUVMapRandomVectorNode",
+        "description": "Picks a random tile from a texture grid. Set the row and column counts and optionally flip U or V for variety.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "randomDivisionHeightGrid", "type": "uint"},
+            {"name": "randomDivisionWidthGrid", "type": "uint"},
+            {"name": "randomFlipU", "type": "bool"},
+            {"name": "randomFlipV", "type": "bool"},
+            {"name": "randomGatherSeedValue", "type": "uint"},
+            {"name": "randomGatherType", "type": "uint"}
+        ]
+    },
+    {
+        "name": "FxUVMapVectorNode",
+        "description": "Selects a region of a texture. UVWH specifies the origin and dimensions. Set grid divisions and flips to map a texture sheet.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "divisionHeightGrid", "type": "uint"},
+            {"name": "divisionWidthGrid", "type": "uint"},
+            {"name": "flipU", "type": "bool"},
+            {"name": "flipV", "type": "bool"},
+            {"name": "uvwh", "type": "Vector4"}
+        ]
+    },
+    {
+        "name": "FxUniformAccelTimeVectorNode",
+        "description": "Calculates displacement from velocity and constant acceleration at the supplied time. Connect DragTime to shape the motion.",
+        "title": "UniAccelTime",
+        "inputs": [
+            {"name": "velocity", "type": "Vector"},
+            {"name": "accel", "type": "Vector"},
+            {"name": "time", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": []
+    },
+    {
+        "name": "FxUniformAccelVectorNode",
+        "description": "Calculates displacement under constant acceleration using particle age. Supply the starting velocity and acceleration.",
+        "title": "UniAccel",
+        "inputs": [
+            {"name": "velocity", "type": "Vector"},
+            {"name": "accel", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": []
+    },
+    {
+        "name": "FxUniformVelocityTimeVectorNode",
+        "description": "Multiplies velocity by the supplied time to get displacement. Use a custom time input to speed up or slow down motion.",
+        "title": "UniVelocityTime",
+        "inputs": [
+            {"name": "velocity", "type": "Vector"},
+            {"name": "time", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": []
+    },
+    {
+        "name": "FxUniformVelocityVectorNode",
+        "description": "Converts a constant velocity into displacement using particle age. Add a starting position to place the result in the scene.",
+        "title": "UniVelocity",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": []
+    },
+    {
+        "name": "FxUpdateSleepControlNode",
+        "description": "Controls when the effect stops updating. sleepType selects camera distance, the end of generation or projected area. syncVisible links visibility to sleep.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Control"}],
+        "properties": [
+            {"name": "cameraDistance", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "lodAreaLevelThreshold", "type": "float"},
+            {"name": "lodAreaRadiusSize", "type": "float"},
+            {"name": "sleepType", "type": "uint"},
+            {"name": "syncVisible", "type": "bool"}
+        ]
+    },
+    {
+        "name": "FxVelocityVerletVectorNode",
+        "description": "Integrates particle motion from initialPosition, initialVelocity and accel. Use friction, restitution, bounce count and sleep velocity to control how particles settle.",
+        "inputs": [
+            {"name": "accel", "type": "Vector"},
+            {"name": "initialVelocity", "type": "Vector"},
+            {"name": "initialPosition", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "airFriction", "type": "float"},
+            {"name": "collisionType", "type": "uint"},
+            {"name": "enablePolygonCache", "type": "bool"},
+            {"name": "freeFrames", "type": "uint"},
+            {"name": "numBounce", "type": "uint"},
+            {"name": "polygonCacheOffset", "type": "Vector4"},
+            {"name": "polygonCacheRadius", "type": "float"},
+            {"name": "restitution", "type": "float"},
+            {"name": "sleepType", "type": "uint"},
+            {"name": "sleepVelocity", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxWindEmitNode",
+        "description": "Adjusts emission according to wind speed. Set the speed limits and sensitivity to control how strongly wind affects the incoming count.",
+        "inputs": [{"name": "input", "type": "Emit"}],
+        "outputs": [{"name": "output", "type": "Emit"}],
+        "properties": [
+            {"name": "emitType", "type": "uint"},
+            {"name": "rangeWindEmitScale", "type": "float"},
+            {"name": "rangeWindSpeedMax", "type": "float"},
+            {"name": "rangeWindSpeedMin", "type": "float"},
+            {"name": "sensitivity", "type": "float"},
+            {"name": "windSpeedLimit", "type": "float"}
+        ]
+    },
+    {
+        "name": "FxWorldPosDeltaVectorNode",
+        "description": "Outputs a change in world position over the selected delay. Use scale and maxDeltaLength to limit the response to sudden movement.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "delayTime", "type": "float"},
+            {"name": "maxDeltaLength", "type": "float"},
+            {"name": "scale", "type": "float"},
+            {"name": "yDownCorrect", "type": "bool"},
+            {"name": "yDownLength", "type": "float"}
+        ]
+    },
+    {
+        "name": "TppCameraShakeProgramEffectNode",
+        "description": "Plays a camera shake using a named noise pattern. Set strength, frequency, distance falloff and the limit distance.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "ProgramEffect"}],
+        "properties": [
+            {"name": "decayRate", "type": "float"},
+            {"name": "distanceDecayType", "type": "uint"},
+            {"name": "emitType", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "frequencyScale", "type": "float"},
+            {"name": "limitDistance", "type": "float"},
+            {"name": "noiseName", "type": "string"},
+            {"name": "power", "type": "float"}
+        ]
+    },
+    {
+        "name": "TppCigaretteSmokeProgramEffectNode",
+        "description": "Creates a smoke effect at an offset from the effect origin. Customize the base color and random seed.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "ProgramEffect"}],
+        "properties": [
+            {"name": "baseColor", "type": "Vector4"},
+            {"name": "enable", "type": "bool"},
+            {"name": "offsetPos", "type": "Vector4"},
+            {"name": "randomSeed", "type": "uint"}
+        ]
+    },
+    {
+        "name": "TppConstantSkyMaterialNode",
+        "description": "Draws a sky texture with adjustable luminance and fog response. Set fogGain to control the influence of fog.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "fogGain", "type": "float"},
+            {"name": "luminance", "type": "float"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "TppDropletProgramEffectNode",
+        "description": "Creates a droplet effect. Adjust radius and duration to control its extent and lifetime.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "ProgramEffect"}],
+        "properties": [
+            {"name": "duration", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "0x602939CF", "type": "float"},
+            {"name": "radius", "type": "float"}
+        ]
+    },
+    {
+        "name": "TppFireLightProgramEffectNode",
+        "description": "Creates a moving fire light. Set its offset, radius, attenuation and transition velocity over its lifetime.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "ProgramEffect"}],
+        "properties": [
+            {"name": "attenuation", "type": "float"},
+            {"name": "duration", "type": "float"},
+            {"name": "enable", "type": "bool"},
+            {"name": "life", "type": "float"},
+            {"name": "offsetPos", "type": "Vector4"},
+            {"name": "radius", "type": "float"},
+            {"name": "transitionVelocity", "type": "float"}
+        ]
+    },
+    {
+        "name": "TppFireMaterialNode",
+        "description": "Combines fire color, opacity and distortion textures. Adjust bloom, luminance and exposure response for the bright regions.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "alphaDistortionPower", "type": "float"},
+            {"name": "0x906ECFE6", "type": "float"},
+            {"name": "0xEEF8B4F9", "type": "float"},
+            {"name": "0xE60A0421", "type": "float"},
+            {"name": "0x7C16B24E", "type": "float"},
+            {"name": "0x6453FFF6", "type": "float"},
+            {"name": "0xCFBC2236", "type": "float"},
+            {"name": "alphaTextureFile", "type": "string"},
+            {"name": "baseDistortionSpeed", "type": "float"},
+            {"name": "blendType", "type": "uint"},
+            {"name": "bloomColor", "type": "Vector4"},
+            {"name": "bloomLuminance", "type": "float"},
+            {"name": "cameraZOffset", "type": "float"},
+            {"name": "0xA4C70E53", "type": "float"},
+            {"name": "0x28CB2E0A", "type": "float"},
+            {"name": "0xC4D89F78", "type": "float"},
+            {"name": "0xF453D801", "type": "float"},
+            {"name": "0xB1F37320", "type": "float"},
+            {"name": "0x82EE42C0", "type": "float"},
+            {"name": "colorTextureBlendRate", "type": "float"},
+            {"name": "distortionTextureFile", "type": "string"},
+            {"name": "luminance", "type": "float"},
+            {"name": "maxExposure", "type": "float"},
+            {"name": "maxLuminanceScale", "type": "float"},
+            {"name": "minExposure", "type": "float"},
+            {"name": "minLuminanceScale", "type": "float"},
+            {"name": "softBlend", "type": "bool"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureAnimeBlendHeight", "type": "uint"},
+            {"name": "textureAnimeBlendTime", "type": "float"},
+            {"name": "textureAnimeBlendWidth", "type": "uint"},
+            {"name": "textureAnimeRandomStart", "type": "bool"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "TppGlassMaterialNode",
+        "description": "Uses a model material with separate albedo, normal and reflection textures to render glass.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "materialName", "type": "string"},
+            {"name": "modelFile", "type": "PathCode"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "textureFileAlbedo", "type": "string"},
+            {"name": "textureFileNormal", "type": "string"},
+            {"name": "textureFileReflection", "type": "string"}
+        ]
+    },
+    {
+        "name": "TppLensFlareProgramEffectNode",
+        "description": "Places one or more lens flares at specified offsets. Select a flare by dataset and name. Set its viewing angle, distance, temperature and illuminance.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "ProgramEffect"}],
+        "properties": [
+            {"name": "baseDistance", "type": "float"},
+            {"name": "drawPriority", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "lensFlareDataSet", "type": "PathCode"},
+            {"name": "lensFlareName", "type": "string"},
+            {"name": "limitDistance", "type": "float"},
+            {"name": "luminousTemperature", "type": "float"},
+            {"name": "lux", "type": "float"},
+            {"name": "numFlare", "type": "uint"},
+            {"name": "offsets", "type": "Vector4[]", "defaultCount": 1},
+            {"name": "receiveName", "type": "string"},
+            {"name": "useLimitDistanceOfShapes", "type": "bool"},
+            {"name": "visibleAngle", "type": "float"},
+            {"name": "zCheckMargin", "type": "float"}
+        ]
+    },
+    {
+        "name": "TppLensFlareShapeNode",
+        "description": "Places a lens flare per particle. Supply position, visible angle, distance, rotation and color. Choose the flare dataset and name in Properties.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "position", "type": "Vector"},
+            {"name": "visibleAngle", "type": "Vector"},
+            {"name": "distance", "type": "Vector"},
+            {"name": "rot", "type": "Vector"},
+            {"name": "color", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "drawPriority", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "lensFlareDataSet", "type": "PathCode"},
+            {"name": "lensFlareName", "type": "string"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "receiveName", "type": "string"},
+            {"name": "useLimitDistanceOfShapes", "type": "bool"},
+            {"name": "zCheckMargin", "type": "float"}
+        ]
+    },
+    {
+        "name": "TppLightProbeProgramEffectNode",
+        "description": "Adds a light probe to the effect. Set lighting coefficients and the inner and outer extents of the volume. drawRejectionLevel controls culling.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "ProgramEffect"}],
+        "properties": [
+            {"name": "coefficients", "type": "Vector4[]", "defaultCount": 9},
+            {"name": "drawRejectionLevel", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "innerScaleXNegative", "type": "float"},
+            {"name": "innerScaleXPositive", "type": "float"},
+            {"name": "innerScaleYNegative", "type": "float"},
+            {"name": "innerScaleYPositive", "type": "float"},
+            {"name": "innerScaleZNegative", "type": "float"},
+            {"name": "innerScaleZPositive", "type": "float"},
+            {"name": "isCameraFadeLod", "type": "bool"},
+            {"name": "outerScaleX", "type": "float"},
+            {"name": "outerScaleY", "type": "float"},
+            {"name": "outerScaleZ", "type": "float"}
+        ]
+    },
+    {
+        "name": "TppLightProbeShapeNode",
+        "description": "Places a light probe per particle. Drive position, scale and intensity with vectors. Set the lighting coefficients and volume extents in Properties.",
+        "inputs": [
+            {"name": "emit", "type": "Emit"},
+            {"name": "life", "type": "Life"},
+            {"name": "position", "type": "Vector"},
+            {"name": "scale", "type": "Vector"},
+            {"name": "intensity", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Shape"}],
+        "properties": [
+            {"name": "autoBoundingBoxMargin", "type": "Vector4"},
+            {"name": "boundingBoxType", "type": "uint"},
+            {"name": "coefficients", "type": "Vector4[]", "defaultCount": 9},
+            {"name": "drawRejectionLevel", "type": "uint"},
+            {"name": "enable", "type": "bool"},
+            {"name": "innerScaleXNegative", "type": "float"},
+            {"name": "innerScaleXPositive", "type": "float"},
+            {"name": "innerScaleYNegative", "type": "float"},
+            {"name": "innerScaleYPositive", "type": "float"},
+            {"name": "innerScaleZNegative", "type": "float"},
+            {"name": "innerScaleZPositive", "type": "float"},
+            {"name": "localSpace", "type": "bool"},
+            {"name": "manualBoundingBoxOffset", "type": "Vector4"},
+            {"name": "manualBoundingBoxSize", "type": "Vector4"},
+            {"name": "numSimulatedMaxParticle", "type": "uint"},
+            {"name": "outerScaleX", "type": "float"},
+            {"name": "outerScaleY", "type": "float"},
+            {"name": "outerScaleZ", "type": "float"}
+        ]
+    },
+    {
+        "name": "TppLiquidMaterial2Node",
+        "description": "Shades liquid with a normal map, reflection cube and scene lights. Adjust transparency, roughness and Fresnel response.",
+        "title": "TppLiquid2",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "ambientRate", "type": "float"},
+            {"name": "cameraFadeInFar", "type": "float"},
+            {"name": "cameraFadeInNear", "type": "float"},
+            {"name": "cameraZOffset", "type": "float"},
+            {"name": "cubeTextureFile", "type": "string"},
+            {"name": "directionalLightRate", "type": "float"},
+            {"name": "distortionSlide", "type": "float"},
+            {"name": "normalTextureFile", "type": "string"},
+            {"name": "opaque", "type": "bool"},
+            {"name": "pointLightRate", "type": "float"},
+            {"name": "receiveShadowMap", "type": "bool"},
+            {"name": "reflectionFresnelBias", "type": "float"},
+            {"name": "reflectionFresnelDirectionalLightMaxExposure", "type": "float"},
+            {"name": "reflectionFresnelDirectionalLightMaxScale", "type": "float"},
+            {"name": "reflectionFresnelDirectionalLightMinExposure", "type": "float"},
+            {"name": "reflectionFresnelDirectionalLightMinScale", "type": "float"},
+            {"name": "reflectionFresnelPower", "type": "float"},
+            {"name": "reflectionFresnelScaleBase", "type": "float"},
+            {"name": "reflectionFresnelScaleMaxExposure", "type": "float"},
+            {"name": "reflectionFresnelScaleMaxScale", "type": "float"},
+            {"name": "reflectionFresnelScaleMinExposure", "type": "float"},
+            {"name": "reflectionFresnelScaleMinScale", "type": "float"},
+            {"name": "roughness", "type": "float"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "softBlend", "type": "bool"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureAnimeBlendFrame", "type": "float"},
+            {"name": "textureAnimeBlendHeight", "type": "uint"},
+            {"name": "textureAnimeBlendWidth", "type": "uint"},
+            {"name": "textureAnimeClamp", "type": "bool"},
+            {"name": "textureAnimeRandomStart", "type": "bool"},
+            {"name": "textureFile", "type": "string"},
+            {"name": "transparency", "type": "float"}
+        ]
+    },
+    {
+        "name": "TppLiquidMaterialNode",
+        "description": "Renders liquid with animated texture frames, distortion and highlights. Adjust the color blend and opacity to control its appearance.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "addAlbedoColor", "type": "Vector4"},
+            {"name": "addColorBlendOffset", "type": "float"},
+            {"name": "addColorBlendRate", "type": "float"},
+            {"name": "alphaOffset", "type": "float"},
+            {"name": "alphaScale", "type": "float"},
+            {"name": "diffuseMax", "type": "float"},
+            {"name": "diffuseMin", "type": "float"},
+            {"name": "distortionBlendOffset", "type": "float"},
+            {"name": "distortionBlendRate", "type": "float"},
+            {"name": "distortionRate", "type": "float"},
+            {"name": "opaque", "type": "bool"},
+            {"name": "shadowed", "type": "bool"},
+            {"name": "softBlend", "type": "bool"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "speculerPower", "type": "float"},
+            {"name": "speculerSharpness", "type": "float"},
+            {"name": "textureAnimeBlendHeight", "type": "uint"},
+            {"name": "textureAnimeBlendTime", "type": "float"},
+            {"name": "textureAnimeBlendWidth", "type": "uint"},
+            {"name": "textureAnimeRandomStart", "type": "bool"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "TppRainMaterialNode",
+        "description": "Renders rain with diffuse and normal textures. Control lighting, thunder response and blending where the rain meets scene geometry.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "addBlend", "type": "bool"},
+            {"name": "ambientOffset", "type": "Vector4"},
+            {"name": "applyThunder", "type": "bool"},
+            {"name": "diffuseScale", "type": "float"},
+            {"name": "diffuseTextureFile", "type": "string"},
+            {"name": "newLightSearch", "type": "bool"},
+            {"name": "newLightSearchBoundingSize", "type": "Vector4"},
+            {"name": "newLightSearchOffset", "type": "Vector4"},
+            {"name": "normalTextureFile", "type": "string"},
+            {"name": "softBlend", "type": "bool"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "speculerPower", "type": "float"},
+            {"name": "speculerSharpness", "type": "float"}
+        ]
+    },
+    {
+        "name": "TppScatteringMaterialNode",
+        "description": "Draws a textured particle with light scattering. Adjust luminance, scattering offset and soft blending.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "luminance", "type": "float"},
+            {"name": "scatteringRateOffset", "type": "float"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "softBlend", "type": "bool"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "TppSmokeMaterialNode",
+        "description": "Shades smoke with ambient, directional and point lights. Supply a normal texture for surface detail and enable shadows as needed.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "ambientRate", "type": "float"},
+            {"name": "cameraFadeInFar", "type": "float"},
+            {"name": "cameraFadeInNear", "type": "float"},
+            {"name": "directionalLightRate", "type": "float"},
+            {"name": "normalTextureFile", "type": "string"},
+            {"name": "pointLightRate", "type": "float"},
+            {"name": "receiveShadowMap", "type": "bool"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "softBlend", "type": "bool"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "TppSpecularLightInfluenceMaterialNode",
+        "description": "Adds specular highlights to a lit particle material. Use a normal map and shininess to shape the highlights.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "ambientRate", "type": "float"},
+            {"name": "cameraFadeInFar", "type": "float"},
+            {"name": "cameraFadeInNear", "type": "float"},
+            {"name": "cameraZOffset", "type": "float"},
+            {"name": "directionalLightRate", "type": "float"},
+            {"name": "normalMap", "type": "string"},
+            {"name": "opaque", "type": "bool"},
+            {"name": "pointLightRate", "type": "float"},
+            {"name": "shininess", "type": "float"},
+            {"name": "softBlend", "type": "bool"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureFile", "type": "string"}
+        ]
+    },
+    {
+        "name": "TppWeatherScrollAnimationMaterialNode",
+        "description": "Animates weather textures by scrolling and rotating layers. Adjust tiling, turbulence, brightness and exposure response.",
+        "inputs": [],
+        "outputs": [{"name": "output", "type": "Material"}],
+        "properties": [
+            {"name": "blendType", "type": "uint"},
+            {"name": "cameraZOffset", "type": "float"},
+            {"name": "luminance", "type": "float[]", "defaultCount": 3},
+            {"name": "scrollRotate1Base", "type": "float"},
+            {"name": "scrollRotate1Random", "type": "float"},
+            {"name": "scrollRotate2Base", "type": "float"},
+            {"name": "scrollRotate2Random", "type": "float"},
+            {"name": "scrollTexRepeatX", "type": "float"},
+            {"name": "scrollTexRepeatY", "type": "float"},
+            {"name": "scrollTexScrollSpeed", "type": "float"},
+            {"name": "scrollTextureFile", "type": "string[]", "defaultCount": 3},
+            {"name": "scrollTurbulanceSpeed", "type": "float"},
+            {"name": "shaderType", "type": "uint"},
+            {"name": "softBlendFactor", "type": "float"},
+            {"name": "textureFile", "type": "string"},
+            {"name": "textureRotateZAngle", "type": "float"},
+            {"name": "textureUVHeight", "type": "float"},
+            {"name": "textureUVWidth", "type": "float"}
+        ]
+    },
+    {
+        "name": "WindFxVectorNode",
+        "description": "Applies wind and air resistance to the input. Enable onlyGlobalWind to exclude local wind sources.",
+        "title": "Wind",
+        "inputs": [{"name": "input", "type": "Vector"}],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "airResistanceRate", "type": "float"},
+            {"name": "onlyGlobalWind", "type": "bool"},
+            {"name": "vectorOutputType", "type": "uint"}
+        ]
+    },
+    {
+        "name": "WindFxWindFlowVectorNode",
+        "description": "Moves a particle through wind from its initial position and velocity. Tune air resistance and curvature or disable turbulence.",
+        "title": "WindFlow",
+        "inputs": [
+            {"name": "initialVelocity", "type": "Vector"},
+            {"name": "initialPosition", "type": "Vector"}
+        ],
+        "outputs": [{"name": "output", "type": "Vector"}],
+        "properties": [
+            {"name": "airResistanceRate", "type": "float"},
+            {"name": "curveFactor", "type": "float"},
+            {"name": "ignoreTurbulence", "type": "bool"}
+        ]
+    }
+]
