@@ -135,7 +135,7 @@ namespace Fox.Anim
                 
                 Mtar2MiniDataNode* node = (Mtar2MiniDataNode*)(selfPtr + CommonInfoOffset);
 		    
-                Mtar2MiniDataNode* trackNode = node->Find(HashingBitConverter.ToStrCode32(1337830127));
+                Mtar2MiniDataNode* trackNode = node->Find(new StrCode32("UNIT_TRACK"));
 
                 if (trackNode == null)
                     return null;
