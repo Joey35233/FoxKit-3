@@ -41,7 +41,7 @@ namespace Tpp.GameKit
 
         public override void Init()
         {
-            GameServiceModule.RegisterEventInfo("/Assets/tpp/toolbox/Config/Route/EventInfo.csv", "tpp");
+            GameServiceModule.RegisterEventInfo("/Assets/tpp/toolbox/Config/Route/EventInfo.tsv", "tpp");
             GameServiceModule.RegisterCharacterIdMap(CharacterId32Map);
             GameServiceModule.RegisterRouteIdMapsSaver(SaveRouteIdMaps);
             
@@ -60,6 +60,7 @@ namespace Tpp.GameKit
             GameServiceModule.RegisterRouteNodeEventTypeOverride(new StrCode32("RelaxedIdleAct"), typeof(TppRouteNodeEventRelaxedIdleAct));
             GameServiceModule.RegisterRouteNodeEventTypeOverride(new StrCode32("CautionIdleAct"), typeof(TppRouteNodeEventCautionIdleAct));
             GameServiceModule.RegisterRouteNodeEventTypeOverride(new StrCode32("ConversationIdle"), typeof(TppRouteNodeEventConversationIdle));
+            GameServiceModule.RegisterRouteNodeEventTypeOverride(new StrCode32("SimpleAnimation"), typeof(TppRouteNodeEventSimpleAnimation));
 
             // Edge events
             GameServiceModule.RegisterRouteEdgeEventTypeOverride(new StrCode32("Move"), typeof(TppRouteEdgeEventMove));

@@ -4,9 +4,9 @@
 0x1d9b4cd4	StandActNormal
 0x7812dd98	StandActSmoking
 0x87b99d7a	StandActWalkAround
+0x3657493f	DownActSleepInBed
+0xf528c82c	SitActSleepInBed
+0xd90d9036	StandActLastKnown
+0xffee383b	StandActStab
 
 [hashes]
-0x3657493f
-0xd90d9036
-0xf528c82c
-0xffee383b

@@ -14,8 +14,8 @@ namespace Tpp.GameKit
 {
 	public enum TppRouteEdgeEventHelicopter_DoorSide : uint
 	{
-		[Description("DOOR_SIDE_DEFAULT")]
-		DOOR_SIDE_DEFAULT = 0,
+		[Description("DOOR_SIDE_NONE")]
+		DOOR_SIDE_NONE = 0,
 		[Description("DOOR_SIDE_LEFT")]
 		DOOR_SIDE_LEFT = 1,
 		[Description("DOOR_SIDE_RIGHT")]

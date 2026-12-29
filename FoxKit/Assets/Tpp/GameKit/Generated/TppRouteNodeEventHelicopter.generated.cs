@@ -18,28 +18,13 @@ namespace Tpp.GameKit
 	{
 		// Properties
 		[UnityEngine.SerializeField]
-		private TppRouteEdgeEventHelicopter_DoorState leftDoorState;
+		private TppRouteEdgeEventHelicopter_DoorAction leftDoorAction;
 		
 		[UnityEngine.SerializeField]
-		private TppRouteEdgeEventHelicopter_DoorState rightDoorState;
+		private TppRouteEdgeEventHelicopter_DoorAction rightDoorAction;
 		
 		[UnityEngine.SerializeField]
-		private TppRouteEdgeEventHelicopter_DoorState landingGearState;
-		
-		[UnityEngine.SerializeField]
-		private TppRouteEdgeEventHelicopter_DirectionType directionType;
-		
-		[UnityEngine.SerializeField]
-		private int direction;
-		
-		[UnityEngine.SerializeField]
-		private bool setTargetSpeed;
-		
-		[UnityEngine.SerializeField]
-		private float targetSpeed;
-		
-		[UnityEngine.SerializeField]
-		private float changeTime;
+		private TppRouteEdgeEventHelicopter_LandingGearAction landingGearAction;
 		
 		[UnityEngine.SerializeField]
 		private TppRouteEdgeEventHelicopter_DoorSide defaultDoorSide;
@@ -62,15 +47,10 @@ namespace Tpp.GameKit
 		{
 			if (Fox.GameService.GsRouteDataNodeEvent.ClassInfoInitialized)
 				classInfo = new Fox.Core.EntityInfo("TppRouteNodeEventHelicopter", typeof(TppRouteNodeEventHelicopter), Fox.GameService.GsRouteDataNodeEvent.ClassInfo, 0, null, 0);
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("leftDoorState", Fox.Core.PropertyInfo.PropertyType.UInt32, 112, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, typeof(TppRouteEdgeEventHelicopter_DoorState), Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("rightDoorState", Fox.Core.PropertyInfo.PropertyType.UInt32, 116, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, typeof(TppRouteEdgeEventHelicopter_DoorState), Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("landingGearState", Fox.Core.PropertyInfo.PropertyType.UInt32, 120, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, typeof(TppRouteEdgeEventHelicopter_DoorState), Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("directionType", Fox.Core.PropertyInfo.PropertyType.UInt32, 124, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, typeof(TppRouteEdgeEventHelicopter_DirectionType), Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("direction", Fox.Core.PropertyInfo.PropertyType.Int32, 128, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("setTargetSpeed", Fox.Core.PropertyInfo.PropertyType.Bool, 132, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("targetSpeed", Fox.Core.PropertyInfo.PropertyType.Float, 136, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("changeTime", Fox.Core.PropertyInfo.PropertyType.Float, 140, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("defaultDoorSide", Fox.Core.PropertyInfo.PropertyType.UInt32, 144, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, typeof(TppRouteEdgeEventHelicopter_DoorSide), Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
+			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("leftDoorAction", Fox.Core.PropertyInfo.PropertyType.UInt32, 112, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, typeof(TppRouteEdgeEventHelicopter_DoorAction), Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
+			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("rightDoorAction", Fox.Core.PropertyInfo.PropertyType.UInt32, 116, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, typeof(TppRouteEdgeEventHelicopter_DoorAction), Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
+			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("landingGearAction", Fox.Core.PropertyInfo.PropertyType.UInt32, 120, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, typeof(TppRouteEdgeEventHelicopter_LandingGearAction), Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
+			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("defaultDoorSide", Fox.Core.PropertyInfo.PropertyType.UInt32, 124, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, typeof(TppRouteEdgeEventHelicopter_DoorSide), Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
 
 			ClassInfoInitialized = true;
 		}
@@ -79,22 +59,12 @@ namespace Tpp.GameKit
 		{
 			switch (propertyName)
 			{
-				case "leftDoorState":
-					return leftDoorState;
-				case "rightDoorState":
-					return rightDoorState;
-				case "landingGearState":
-					return landingGearState;
-				case "directionType":
-					return directionType;
-				case "direction":
-					return direction;
-				case "setTargetSpeed":
-					return setTargetSpeed;
-				case "targetSpeed":
-					return targetSpeed;
-				case "changeTime":
-					return changeTime;
+				case "leftDoorAction":
+					return leftDoorAction;
+				case "rightDoorAction":
+					return rightDoorAction;
+				case "landingGearAction":
+					return landingGearAction;
 				case "defaultDoorSide":
 					return defaultDoorSide;
 				default:
@@ -124,29 +94,14 @@ namespace Tpp.GameKit
 		{
 			switch (propertyName)
 			{
-				case "leftDoorState":
-					this.leftDoorState = (TppRouteEdgeEventHelicopter_DoorState)value;
+				case "leftDoorAction":
+					this.leftDoorAction = (TppRouteEdgeEventHelicopter_DoorAction)value;
 					return;
-				case "rightDoorState":
-					this.rightDoorState = (TppRouteEdgeEventHelicopter_DoorState)value;
+				case "rightDoorAction":
+					this.rightDoorAction = (TppRouteEdgeEventHelicopter_DoorAction)value;
 					return;
-				case "landingGearState":
-					this.landingGearState = (TppRouteEdgeEventHelicopter_DoorState)value;
-					return;
-				case "directionType":
-					this.directionType = (TppRouteEdgeEventHelicopter_DirectionType)value;
-					return;
-				case "direction":
-					this.direction = (int)value;
-					return;
-				case "setTargetSpeed":
-					this.setTargetSpeed = (bool)value;
-					return;
-				case "targetSpeed":
-					this.targetSpeed = (float)value;
-					return;
-				case "changeTime":
-					this.changeTime = (float)value;
+				case "landingGearAction":
+					this.landingGearAction = (TppRouteEdgeEventHelicopter_LandingGearAction)value;
 					return;
 				case "defaultDoorSide":
 					this.defaultDoorSide = (TppRouteEdgeEventHelicopter_DoorSide)value;

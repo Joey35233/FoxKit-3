@@ -17,5 +17,15 @@
 0x0000ff9e5652808d	sol_vip_field
 0x000033086a19bafa	sol_vip_village
 0x0000f124539eeb2a	sol_WG_0000
+0x0000b8a0bf169f98	
+0x000080be9fa0751d	FreeTargetEnemy05
+0x0000c399483eb6b6	FriendMan
+0x0000a12406824b2c	Helicopter
+0x00009f88567bd32a	hos_mis_0000
+0x0000062357c12147	Hostage_e20050_003
+0x000079d0b8071b05	Player
+0x0000f6c9796a89e8	Rescue
+0x000023a2d77483a7	sol_guard1
+0x00007a2b100e26e3	SupportHelicopter
 
 [hashes]

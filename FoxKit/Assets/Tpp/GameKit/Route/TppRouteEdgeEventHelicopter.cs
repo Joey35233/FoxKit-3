@@ -14,10 +14,11 @@ namespace Tpp.GameKit
 
 			uint flags = extensions[0];
 			
-			leftDoorState = (TppRouteEdgeEventHelicopter_DoorState)(flags >> 0 & 0x3);
-			rightDoorState = (TppRouteEdgeEventHelicopter_DoorState)(flags >> 2 & 0x3);
-			landingGearState = (TppRouteEdgeEventHelicopter_DoorState)(flags >> 4 & 0x3);
+			leftDoorAction = (TppRouteEdgeEventHelicopter_DoorAction)(flags >> 0 & 0x3);
+			rightDoorAction = (TppRouteEdgeEventHelicopter_DoorAction)(flags >> 2 & 0x3);
+			landingGearAction = (TppRouteEdgeEventHelicopter_LandingGearAction)(flags >> 4 & 0x3);
 			directionType = (TppRouteEdgeEventHelicopter_DirectionType)(flags >> 6 & 0x3);
+			// DOOR_SIDE_NONE keeps the side set by an earlier event.
 			defaultDoorSide = (TppRouteEdgeEventHelicopter_DoorSide)(flags >> 8 & 0x3);
 			setTargetSpeed = (flags >> 10 & 1) != 0;
 
@@ -31,9 +32,9 @@ namespace Tpp.GameKit
 		public override void WriteExtensions(Span<uint> destination)
 		{
 			uint flags = 0;
-			flags |= ((uint)leftDoorState & 0x3) << 0;
-			flags |= ((uint)rightDoorState & 0x3) << 2;
-			flags |= ((uint)landingGearState & 0x3) << 4;
+			flags |= ((uint)leftDoorAction & 0x3) << 0;
+			flags |= ((uint)rightDoorAction & 0x3) << 2;
+			flags |= ((uint)landingGearAction & 0x3) << 4;
 			flags |= ((uint)directionType & 0x3) << 6;
 			flags |= ((uint)defaultDoorSide & 0x3) << 8;
 			flags |= (setTargetSpeed ? 1u : 0u) << 10;

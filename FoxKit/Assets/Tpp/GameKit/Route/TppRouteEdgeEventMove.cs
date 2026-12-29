@@ -10,17 +10,16 @@ namespace Tpp.GameKit
 		{
 			base.OnDeserializeEntity(logger);
 			
-			speed = extensions[0] == 0 ? 3f : extensions[0] / 100.0f;
+			// For animal heards, their radius in centimeters. For other routers with sight move paths, the time to reach the next point in seconds. 
+			// 0 -> 3 m for herds, 5 s for sight move paths, no delay for helicopter gunner.
+			time_or_animalHerdRadius = extensions[0] / 100f;
 			
 			Debug.Assert(extensions[1] == 0 && extensions[2] == 0 && extensions[3] == 0);
 		}
 
 		public override void WriteExtensions(Span<uint> destination)
 		{
-			// Zero means "default speed" (3) on read, so write the default back as zero
-			uint encodedSpeed = speed == 3f ? 0 : (uint)Mathf.RoundToInt(speed * 100f);
-
-			destination[0] = encodedSpeed;
+			destination[0] = (uint)Mathf.RoundToInt(time_or_animalHerdRadius * 100f);
 			destination[1] = 0;
 			destination[2] = 0;
 			destination[3] = 0;

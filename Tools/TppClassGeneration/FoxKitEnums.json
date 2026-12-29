@@ -44,21 +44,41 @@
 		]
 	},
 	{
-		"name": "TppRouteEdgeEventHelicopter_DoorState",
+		"name": "TppRouteEdgeEventHelicopter_DoorAction",
 		"namespace": "TppGameKit",
 		"type": "switch",
 		"underlying_type": "uint",
 		"values": [
 			{
-				"name": "DOOR_STATE_DEFAULT",
+				"name": "DOOR_ACTION_NONE",
 				"value": 0
 			},
 			{
-				"name": "DOOR_STATE_A",
+				"name": "DOOR_ACTION_CLOSE",
 				"value": 1
 			},
 			{
-				"name": "DOOR_STATE_B",
+				"name": "DOOR_ACTION_OPEN",
+				"value": 2
+			}
+		]
+	},
+	{
+		"name": "TppRouteEdgeEventHelicopter_LandingGearAction",
+		"namespace": "TppGameKit",
+		"type": "switch",
+		"underlying_type": "uint",
+		"values": [
+			{
+				"name": "LANDING_GEAR_ACTION_NONE",
+				"value": 0
+			},
+			{
+				"name": "LANDING_GEAR_ACTION_UP",
+				"value": 1
+			},
+			{
+				"name": "LANDING_GEAR_ACTION_DOWN",
 				"value": 2
 			}
 		]
@@ -94,7 +114,7 @@
 		"underlying_type": "uint",
 		"values": [
 			{
-				"name": "DOOR_SIDE_DEFAULT",
+				"name": "DOOR_SIDE_NONE",
 				"value": 0
 			},
 			{

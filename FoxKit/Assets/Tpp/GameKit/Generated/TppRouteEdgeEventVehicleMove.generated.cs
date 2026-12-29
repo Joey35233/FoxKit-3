@@ -24,7 +24,10 @@ namespace Tpp.GameKit
 		private float kph;
 		
 		[UnityEngine.SerializeField]
-		private uint flags;
+		private bool fire;
+		
+		[UnityEngine.SerializeField]
+		private bool antiPlayerAim;
 		
 		// ClassInfos
 		public static new bool ClassInfoInitialized = false;
@@ -46,7 +49,8 @@ namespace Tpp.GameKit
 				classInfo = new Fox.Core.EntityInfo("TppRouteEdgeEventVehicleMove", typeof(TppRouteEdgeEventVehicleMove), Fox.GameService.GsRouteDataEdgeEvent.ClassInfo, 0, null, 0);
 			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("railId", Fox.Core.PropertyInfo.PropertyType.String, 88, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
 			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("kph", Fox.Core.PropertyInfo.PropertyType.Float, 96, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("flags", Fox.Core.PropertyInfo.PropertyType.UInt32, 100, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
+			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("fire", Fox.Core.PropertyInfo.PropertyType.Bool, 100, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
+			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("antiPlayerAim", Fox.Core.PropertyInfo.PropertyType.Bool, 101, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
 
 			ClassInfoInitialized = true;
 		}
@@ -59,8 +63,10 @@ namespace Tpp.GameKit
 					return railId;
 				case "kph":
 					return kph;
-				case "flags":
-					return flags;
+				case "fire":
+					return fire;
+				case "antiPlayerAim":
+					return antiPlayerAim;
 				default:
 					return base.GetProperty(propertyName);
 			}
@@ -94,8 +100,11 @@ namespace Tpp.GameKit
 				case "kph":
 					this.kph = (float)value;
 					return;
-				case "flags":
-					this.flags = (uint)value;
+				case "fire":
+					this.fire = (bool)value;
+					return;
+				case "antiPlayerAim":
+					this.antiPlayerAim = (bool)value;
 					return;
 				default:
 					base.SetProperty(propertyName, value);

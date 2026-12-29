@@ -1,4 +1,0 @@
-﻿CanUseSearchLight
-CanNotUseSearchLight
-IsGimmickBroken
-IsNotGimmickBroken

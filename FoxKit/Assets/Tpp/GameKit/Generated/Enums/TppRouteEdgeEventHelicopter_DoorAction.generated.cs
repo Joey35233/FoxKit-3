@@ -12,13 +12,13 @@ using System.ComponentModel;
 
 namespace Tpp.GameKit
 {
-	public enum TppRouteEdgeEventHelicopter_DoorState : uint
+	public enum TppRouteEdgeEventHelicopter_DoorAction : uint
 	{
-		[Description("DOOR_STATE_DEFAULT")]
-		DOOR_STATE_DEFAULT = 0,
-		[Description("DOOR_STATE_A")]
-		DOOR_STATE_A = 1,
-		[Description("DOOR_STATE_B")]
-		DOOR_STATE_B = 2,
+		[Description("DOOR_ACTION_NONE")]
+		DOOR_ACTION_NONE = 0,
+		[Description("DOOR_ACTION_CLOSE")]
+		DOOR_ACTION_CLOSE = 1,
+		[Description("DOOR_ACTION_OPEN")]
+		DOOR_ACTION_OPEN = 2,
 	}
 }

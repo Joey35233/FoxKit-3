@@ -10,18 +10,19 @@ namespace Tpp.GameKit
 		{
 			base.OnDeserializeEntity(logger);
 			
-			unknown0 = extensions[0] / 10f;
-			unknown1 = extensions[1] / 10f;
-			unknown2 = extensions[2] / 10f;
+			// Use farSpeed if >= farDistance, else nearSpeed
+			farSpeed = extensions[0] / 100f;
+			nearSpeed = extensions[1] / 100f;
+			farDistance = extensions[2] / 100f;
 			
 			Debug.Assert(extensions[3] == 0);
 		}
 
 		public override void WriteExtensions(Span<uint> destination)
 		{
-			destination[0] = (uint)Mathf.RoundToInt(unknown0 * 10f);
-			destination[1] = (uint)Mathf.RoundToInt(unknown1 * 10f);
-			destination[2] = (uint)Mathf.RoundToInt(unknown2 * 10f);
+			destination[0] = (uint)Mathf.RoundToInt(farSpeed * 100f);
+			destination[1] = (uint)Mathf.RoundToInt(nearSpeed * 100f);
+			destination[2] = (uint)Mathf.RoundToInt(farDistance * 100f);
 			destination[3] = 0;
 		}
 	}

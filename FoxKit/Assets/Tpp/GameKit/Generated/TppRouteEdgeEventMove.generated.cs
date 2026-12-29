@@ -18,7 +18,7 @@ namespace Tpp.GameKit
 	{
 		// Properties
 		[UnityEngine.SerializeField]
-		private float speed;
+		private float time_or_animalHerdRadius;
 		
 		// ClassInfos
 		public static new bool ClassInfoInitialized = false;
@@ -38,7 +38,7 @@ namespace Tpp.GameKit
 		{
 			if (Fox.GameService.GsRouteDataEdgeEvent.ClassInfoInitialized)
 				classInfo = new Fox.Core.EntityInfo("TppRouteEdgeEventMove", typeof(TppRouteEdgeEventMove), Fox.GameService.GsRouteDataEdgeEvent.ClassInfo, 0, null, 0);
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("speed", Fox.Core.PropertyInfo.PropertyType.Float, 88, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
+			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("time_or_animalHerdRadius", Fox.Core.PropertyInfo.PropertyType.Float, 88, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
 
 			ClassInfoInitialized = true;
 		}
@@ -47,8 +47,8 @@ namespace Tpp.GameKit
 		{
 			switch (propertyName)
 			{
-				case "speed":
-					return speed;
+				case "time_or_animalHerdRadius":
+					return time_or_animalHerdRadius;
 				default:
 					return base.GetProperty(propertyName);
 			}
@@ -76,8 +76,8 @@ namespace Tpp.GameKit
 		{
 			switch (propertyName)
 			{
-				case "speed":
-					this.speed = (float)value;
+				case "time_or_animalHerdRadius":
+					this.time_or_animalHerdRadius = (float)value;
 					return;
 				default:
 					base.SetProperty(propertyName, value);

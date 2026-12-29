@@ -60,7 +60,7 @@ namespace Fox.GameService
             string[] eventInfo = Fox.Fs.FileSystem.ReadLines(eventInfoPath);
             for (uint i = 1; i < eventInfo.Length; i++)
             {
-                string[] lineData = eventInfo[i].Split(',');
+                string[] lineData = eventInfo[i].Split('\t');
 
                 string id = lineData[0];
                 

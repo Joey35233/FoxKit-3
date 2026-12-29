@@ -18,13 +18,13 @@ namespace Tpp.GameKit
 	{
 		// Properties
 		[UnityEngine.SerializeField]
-		private float unknown0;
+		private float farSpeed;
 		
 		[UnityEngine.SerializeField]
-		private float unknown1;
+		private float nearSpeed;
 		
 		[UnityEngine.SerializeField]
-		private float unknown2;
+		private float farDistance;
 		
 		// ClassInfos
 		public static new bool ClassInfoInitialized = false;
@@ -44,9 +44,9 @@ namespace Tpp.GameKit
 		{
 			if (Fox.GameService.GsRouteDataEdgeEvent.ClassInfoInitialized)
 				classInfo = new Fox.Core.EntityInfo("TppRouteEdgeEventChase", typeof(TppRouteEdgeEventChase), Fox.GameService.GsRouteDataEdgeEvent.ClassInfo, 0, null, 0);
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("unknown0", Fox.Core.PropertyInfo.PropertyType.Float, 88, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("unknown1", Fox.Core.PropertyInfo.PropertyType.Float, 92, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
-			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("unknown2", Fox.Core.PropertyInfo.PropertyType.Float, 96, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
+			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("farSpeed", Fox.Core.PropertyInfo.PropertyType.Float, 88, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
+			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("nearSpeed", Fox.Core.PropertyInfo.PropertyType.Float, 92, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
+			classInfo.AddStaticProperty(new Fox.Core.PropertyInfo("farDistance", Fox.Core.PropertyInfo.PropertyType.Float, 96, 1, Fox.Core.PropertyInfo.ContainerType.StaticArray, null, null, Fox.Core.PropertyInfo.PropertyStorage.Instance, Fox.Core.PropertyInfo.BackingType.Field, Fox.Core.PropertyInfo.PropertyExport.ReadableInEditor | Fox.Core.PropertyInfo.PropertyExport.WritableInEditor));
 
 			ClassInfoInitialized = true;
 		}
@@ -55,12 +55,12 @@ namespace Tpp.GameKit
 		{
 			switch (propertyName)
 			{
-				case "unknown0":
-					return unknown0;
-				case "unknown1":
-					return unknown1;
-				case "unknown2":
-					return unknown2;
+				case "farSpeed":
+					return farSpeed;
+				case "nearSpeed":
+					return nearSpeed;
+				case "farDistance":
+					return farDistance;
 				default:
 					return base.GetProperty(propertyName);
 			}
@@ -88,14 +88,14 @@ namespace Tpp.GameKit
 		{
 			switch (propertyName)
 			{
-				case "unknown0":
-					this.unknown0 = (float)value;
+				case "farSpeed":
+					this.farSpeed = (float)value;
 					return;
-				case "unknown1":
-					this.unknown1 = (float)value;
+				case "nearSpeed":
+					this.nearSpeed = (float)value;
 					return;
-				case "unknown2":
-					this.unknown2 = (float)value;
+				case "farDistance":
+					this.farDistance = (float)value;
 					return;
 				default:
 					base.SetProperty(propertyName, value);

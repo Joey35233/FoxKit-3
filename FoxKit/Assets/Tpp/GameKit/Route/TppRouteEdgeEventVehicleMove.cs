@@ -18,9 +18,12 @@ namespace Tpp.GameKit
 			
 			kph = extensions[1] / 100f * 1000f / 3600f;
 
-			flags = extensions[2];
-			Debug.Assert(flags == 0);
+			// Edge versions of VehicleFire and VehicleAntiPlayerAim. Both together are VehicleAntiPlayerFire.
+			uint flags = extensions[2];
+			fire = (flags >> 0 & 1) != 0;
+			antiPlayerAim = (flags >> 1 & 1) != 0;
 			
+			Debug.Assert(flags >> 2 == 0);
 			Debug.Assert(extensions[3] == 0);
 		}
 
@@ -30,7 +33,7 @@ namespace Tpp.GameKit
 
 			destination[0] = HashingBitConverter.StrCode32ToUInt32(new StrCode32(railId));
 			destination[1] = (uint)Mathf.RoundToInt(kph * 3600f / 1000f * 100f);
-			destination[2] = flags;
+			destination[2] = (fire ? 1u : 0u) << 0 | (antiPlayerAim ? 1u : 0u) << 1;
 			destination[3] = 0;
 		}
 	}
