@@ -1,17 +1,26 @@
 Name	Hash	Type	Files	EXE	Tested	Implemented	Notes
-	0xbf169f98	Edge	tpp;ssd	tpp	tpp	tpp	
+	0xbf169f98	Edge	tpp,ssd	tpp	tpp	tpp	
+Aim	0x773ec435			tpp			Heli
 All	0x54fc2ae8	Edge	tpp	tpp	tpp	tpp	
 BreakSteelTower	0xfdc6527c	Node	tpp	tpp	tpp	tpp	
 CarryHoneyBee	0x7419bc4c	Edge	tpp	tpp	tpp	tpp	
 Caution	0xa17a0f01	Node	tpp	tpp	tpp	tpp	
 CautionDash	0xf4973b94	Edge	tpp	tpp	tpp	tpp	
 CautionIdleAct	0xb135dcbd	Node	tpp	tpp	tpp	tpp	
+CautionMove1	0x1c87cbc1	Edge		ssd			
+CautionMove2	0xccc88fe5	Edge		ssd			
+CautionMove3	0x3c7dba08	Edge	ssd	ssd			
 CautionRun	0x3fb18f25	Edge	tpp	tpp	tpp	tpp	
 CautionRunAim	0xb2cfdeb0	Edge	tpp	tpp	tpp	tpp	
+CautionRunAimFront	0x62fe8037	Edge		tpp			
+CautionRunFire	0x3b27717a	Edge		tpp			
+CautionSearchStandWalkReady	0xbaaf90a7	Edge		tpp			
+CautionSquadIdle	0x8c960491	Node	tpp		tpp		
 CautionSquatFire	0x33a37fd3	Node	tpp	tpp	tpp	tpp	
 CautionSquatIdle	0xafe6aba5	Node	tpp	tpp	tpp	tpp	
-CautionSquatIdleAim	0x0bdd2e2d	Node	tpp	tpp;ssd	tpp	tpp	
+CautionSquatIdleAim	0x0bdd2e2d	Node	tpp	tpp,ssd	tpp	tpp	
 CautionStandFire	0xcd4228a2	Node	tpp	tpp	tpp	tpp	
+CautionStandFireCarrying	0x2d48b3a0	Node		tpp			IsGunAimTypeCombatNodeEventId with CautionStandIdleAim, CautionSquatIdleAim, CautionSquatFire, CautionStandFire, and CautionStandIdleAimCarrying
 CautionStandIdle	0x5560a8e8	Node	tpp	tpp	tpp	tpp	
 CautionStandIdleAim	0xb4b35db2	Node	tpp	ssd	tpp	tpp	
 CautionStandIdleAimCarrying	0xd7324484	Node	tpp	tpp	tpp	tpp	
@@ -23,33 +32,48 @@ CautionWalkAim	0x842ff186	Edge	tpp	tpp	tpp	tpp
 CautionWalkAimFront	0x0af9cff0	Edge	tpp	tpp	tpp	tpp	
 CautionWalkFire	0x4e92ca60	Edge	tpp	tpp	tpp	tpp	
 CautionWalkSearch	0xec2bf82a	Edge	tpp	tpp	tpp	tpp	
-chase	0x2fede452	Edge	tpp	tpp	tpp	tpp	Volgin ride. Extensions are far speed, near speed (m/s) and far distance (m), all times 100. Uses the far speed until within the far distance of the player's horse, then the near speed.
+chase	0x2fede452	Edge	tpp	tpp	tpp	tpp	Volgin ride
 CloseDoor	0x9cb0a020	Node	tpp	tpp	tpp	tpp	
 ConversationIdle	0x5b9b8312	Node	tpp	tpp	tpp	tpp	
+CruiseIdle	0x424607e0	Node	ssd				
+CruiseMove1	0x934de072	Edge	ssd	ssd			
+CruiseMove2	0xd41393e1	Edge		ssd			
+CruiseMove3	0x4455d1b2	Edge		ssd			
 CurtainIn	0x365981e1	Node	tpp	tpp	tpp	tpp	
 CurtainOut	0x1dda7426	Node	tpp	tpp	tpp	tpp	
-Dash	0x0e99d4af	Edge	tpp;ssd	tpp	tpp	tpp	
+Dash	0x0e99d4af	Edge	tpp,ssd	tpp	tpp	tpp	
 Demo	0x329b1e79	Node	tpp	tpp	tpp	tpp	
+DisableLeanOut	0xd5f75342	Node	tpp,gz	gz	tpp		
 DisableStealthMode	0xec9db415	Node	tpp	tpp	tpp	tpp	
-DropPoint	0xb8cccdbd	Node	tpp	tpp	tpp	tpp	Where a helicopter on a drop-off run lets its passengers out, the last point of the route if there is none. Waits until they are all out, ignoring time and loop, then flies the rest of the route. Only uses the door, landing gear and default door side flags.
+DropPoint	0xb8cccdbd	Node	tpp	tpp	tpp	tpp	Ignores time and loop, waits instead for all passengers to disembark.
+Eating	0x12d22784	Node	ssd	ssd			
 Fire	0x56341965	Node	tpp	tpp	tpp	tpp	
-ForwardChangeSpeed	0xf5f90af2	Edge	tpp		tpp	tpp	Used in files but neither the hash nor the name is in the EXE.
+FireMissile	0x253b39d1			tpp			Heli
+FireRocket	0x4f235d0b			tpp			Heli
+ForwardChangeSpeed	0xf5f90af2	Edge	tpp		tpp	tpp	
+HalfRun	0xcd3bb84c	Edge	ssd	ssd			
 HeliIdle	0x4a6c45e5	Node	tpp	tpp	tpp	tpp	
 Holdup	0x404cfa27	Node	ssd	ssd			
 Hovering	0xca744dc5	Node	tpp		tpp	tpp	
+IdleSearch	0xab1c0c56	Node	ssd	ssd			
+Jump	0x8bcf42eb	Edge	ssd	ssd			
 JumpOnly	0x8a397464	Edge	tpp		tpp	tpp	
 JumpRun	0xa414f373	Edge		tpp			
 JumpWalk	0x25a7fb4b	Edge	tpp	tpp	tpp	tpp	
 keep	0xe0e86f37	Edge		tpp			Volgin ride
 Kill	0x64ca1b39	Node	tpp	tpp	tpp	tpp	
-Move	0xfa82af39	Edge	tpp;ssd	tpp	tpp	tpp	extension[0] divided by 100 is the animal herd radius in meters (0 means 3) or, when the route is used as a sight move path, the seconds to the next point (0 means 5, or no delay for the helicopter gunner).
+MapParam	0x3c5db772	Node	ssd	ssd			
+Move	0xfa82af39	Edge	tpp,ssd	tpp	tpp	tpp	
 move	0x15f82e18	Edge	tpp	tpp	tpp	tpp	Volgin ride
 MoveFast	0x0bab841a	Edge	tpp	tpp	tpp	tpp	
 MoveNormal	0x6366befd	Edge	tpp	tpp	tpp	tpp	
 MoveSlow	0xe2647436	Edge	tpp	tpp	tpp	tpp	
 MoveVeryFast	0xf5e07db3	Edge	tpp	tpp	tpp	tpp	
 None	0x0641ed18	Edge	tpp	tpp	tpp	tpp	
-Normal	0xc8f4fcb6	Edge	tpp	tpp	tpp	tpp	Flies along the edge. Extensions are door, landing gear, direction and default door side flags, then direction in degrees, target speed in km/h and speed change time in seconds.
+Normal	0xc8f4fcb6	Edge	tpp	tpp	tpp	tpp	
+NormalIdle	0x751b53b6	Node	ssd	ssd			
+NormalMove	0x135d4fd0	Edge	ssd				
+NormalStandIdle	0x93679f9c	Node	ssd	ssd			
 OnBaseRoute	0x58e54a15	Node	tpp	tpp	tpp	tpp	
 OnTheHill	0xa00447c1	Node	tpp		tpp	tpp	
 OpenDoor	0x91cab03b	Node	tpp		tpp	tpp	
@@ -58,31 +82,36 @@ Peep2	0xaf684742	Node		tpp
 Peep3	0xbf15a25b	Node		tpp			
 PeepLeft	0x557b11ac	Node		tpp			Works inconsistently
 PeepRight	0xf16295d5	Node		tpp			Works inconsistently
-PermitGettingOff	0x2b71cfd7	Edge	tpp	tpp	tpp	tpp	Same extensions as Normal. Also clears the helicopter's 0x800 knowledge flag once the edge is passed.
+PermitGettingOff	0x2b71cfd7	Edge	tpp	tpp	tpp	tpp	
 PermitToGetOff	0x8bae271d	Node	tpp		tpp	tpp	
 PickUpHoneyBee	0x91745efb	Node	tpp	tpp	tpp	tpp	
 PileBunker	0x8fc90826	Node	tpp	tpp	tpp	tpp	
 PutDownHoneyBee	0xdd3f3f69	Node	tpp	tpp	tpp	tpp	
 PutHostageInVehicle	0xa8a8c075	Node	tpp	tpp	tpp	tpp	
 Recovery	0xb93bb366	Node	tpp		tpp	tpp	
-RelaxedIdleAct	0xef94dd47	Node	tpp;ssd	tpp	tpp	tpp	
+RelaxedIdleAct	0xef94dd47	Node	tpp,ssd	tpp	tpp	tpp	
 RelaxedRun	0xa6f6bf5c	Edge	tpp	tpp	tpp	tpp	
-RelaxedStandIdle	0xeafe50df	Node	tpp;ssd	tpp;ssd	tpp	tpp	
+RelaxedStandIdle	0xeafe50df	Node	tpp,ssd	tpp,ssd	tpp	tpp	
 RelaxedStandWalk	0x15519c06	Edge	tpp		tpp	tpp	
 RelaxedStandWalkAct	0xd90e0e31	Edge	tpp		tpp	tpp	extension[0] is often 15 but no soldier or hostage code reads it.
-RelaxedWalk	0x596c1d5a	Edge	tpp;ssd	tpp	tpp	tpp	
-RelaxedWalkAct	0x57c44b72	Edge	tpp;ssd	tpp	tpp	tpp	extension[0] can be 15 but no soldier or hostage code reads it.
+RelaxedWalk	0x596c1d5a	Edge	tpp,ssd	tpp	tpp	tpp	
+RelaxedWalkAct	0x57c44b72	Edge	tpp,ssd	tpp	tpp	tpp	extension[0] can be 15 but no soldier or hostage code reads it.
+ReturnPoint	0x76139c0e	Node	ssd	ssd			
 RideVehicle	0x629e609b	Node	tpp	tpp	tpp	tpp	
+Rotation	0xd5e6d6b0	Edge	ssd				
 RouteMove	0xbdf0061a	Edge	tpp		tpp	tpp	
 RouteMoveFree	0x0d6cab20	Edge	tpp		tpp	tpp	
+Run	0x0d105150	Edge	ssd	ssd			
 RunOnly	0x0b6183e0	Edge	tpp	tpp	tpp	tpp	
 RunWalk	0xfd5d954a	Edge	tpp	tpp	tpp	tpp	
 Salute	0x9e2366c9	Node	tpp	tpp	tpp	tpp	
 SaluteGreeting	0xdef9ae39	Node	tpp	tpp	tpp	tpp	
-SaluteThanks	0xd88980f	Node		tpp;ssd	tpp	tpp	
+SalutePracticeReady	0x2ecea22	Node		tpp,ssd			
+SaluteThanks	0xd88980f	Node		tpp,ssd	tpp	tpp	
 SearchMissile	0xb31fe589	Node	tpp	tpp	tpp	tpp	
-SendMessage	0x8706030d	Node	tpp;ssd	tpp	tpp	tpp	
-SetTargetSpeed	0x520178df	Node	tpp		tpp	tpp	Used in files but neither the hash nor the name is in the EXE.
+SendMessage	0x8706030d	Node	tpp,ssd	tpp	tpp	tpp	
+SetTargetSpeed	0x520178df	Node	tpp		tpp	tpp	
+SimpleAnimation	0x92d87ac	Node		tpp,ssd		tpp	Read by soldiers, Volgin and Eli
 SitInChair	0x9c020434	Node	tpp	tpp	tpp	tpp	
 SkullFaceStandByVehicle	0xa69f808f	Node	tpp	tpp	tpp	tpp	
 SleepOnSofa	0xdc55db23	Node	tpp	tpp	tpp	tpp	
@@ -99,6 +128,11 @@ UseFlashLight	0xe1234074	Node	tpp	tpp	tpp	tpp
 UseFlashLightAlways	0x6fc479d7	Node	tpp	tpp	tpp	tpp	
 UseSearchLight	0x355903f4	Node	tpp	tpp	tpp	tpp	
 Vanish	0x1ee7b1fb	Node	tpp		tpp	tpp	
+Variation1	0x8c18f2c5	Node	ssd	ssd			
+Variation2	0xd564233a	Node	ssd	ssd			
+Variation3	0x31867c9c	Node	ssd	ssd			
+Variation4	0x4c188a70	Node	ssd	ssd			
+VehicleAntiPlayerAim	0x46dcd964	Node		tpp			IsVehicleNodeEventId and GetVehicleTurretCount with VehicleIdle, VehicleFire, VehicleAntiPlayerFire
 VehicleAntiPlayerFire	0x9f695b52	Node	tpp	tpp	tpp	tpp	
 VehicleBackFast	0x161078f0	Edge	tpp	tpp	tpp	tpp	
 VehicleBackNormal	0xbc2d1d7f	Edge	tpp	tpp	tpp	tpp	
@@ -113,51 +147,17 @@ VehicleKmPerHour	0x0274ba40	Edge	tpp	tpp	tpp	tpp
 VehicleMoveFast	0xcfd98902	Edge	tpp	tpp	tpp	tpp	
 VehicleMoveNormal	0xfdcf6771	Edge	tpp	tpp	tpp	tpp	
 VehicleMoveSlow	0xc48fd004	Edge	tpp	tpp	tpp	tpp	
-Wait	0x217e1f18	Node	tpp;ssd	tpp	tpp	tpp	extension[0] can be 1 but does nothing.
+Wait	0x217e1f18	Node	tpp,ssd	tpp	tpp	tpp	extension[0] can be 1 but does nothing.
 WaitIdle	0xafc35aab	Node	tpp	tpp	tpp	tpp	
-Walk	0x234519ee	Edge	tpp;ssd	tpp	tpp	tpp	
+Walk	0x234519ee	Edge	tpp,ssd	tpp	tpp	tpp	
 WalkerGearCautionDash	0xf1dffc4e	Edge	tpp	tpp	tpp	tpp	
 WalkerGearCautionIdle	0xff8dd83c	Node	tpp	tpp	tpp	tpp	
 WalkerGearCautionRun	0x9e620826	Edge	tpp	tpp	tpp	tpp	
 WalkerGearCautionWalk	0x77fa77e4	Edge	tpp	tpp	tpp	tpp	
-WalkerGearGetIn	0x308987da	Node	ssd	tpp;ssd	ssd	ssd	
-WalkerGearGetOut	0x2f00ec35	Node	ssd	tpp;ssd	ssd	ssd	
+WalkerGearGetIn	0x308987da	Node	ssd	tpp,ssd	ssd	ssd	
+WalkerGearGetOut	0x2f00ec35	Node	ssd	tpp,ssd	ssd	ssd	
 WalkerGearRelaxedIdle	0x3a994f4e	Node	tpp	tpp	tpp	tpp	
 WalkerGearRelaxedRun	0x1d25bd30	Edge	tpp	tpp	tpp	tpp	
 WalkerGearRelaxedWalk	0x4e87f5a9	Edge	tpp	tpp	tpp	tpp	
 WalkOnly	0x7dfd69db	Edge	tpp	tpp	tpp	tpp	
-DisableLeanOut	0xd5f75342	Node	tpp;gz	gz	tpp		
-CautionSquadIdle	0x8c960491	Node	tpp		tpp		
-SalutePracticeReady	0x2ecea22	Node		tpp;ssd			Closely related to SaluteGreeting and SaluteThanks. "has the guy salute and say EVF020 "Don't pull any punches!"
-SimpleAnimation	0x92d87ac	Node		tpp;ssd		tpp	Read by soldiers, Volgin and Liquid. Same as an idle event with no handler of its own, but if extension[0] is not 0 it ends with the animation instead of after its time. Not in any files.
-CautionSearchStandWalkReady	0xbaaf90a7	Edge		tpp			
-CautionRunFire	0x3b27717a	Edge		tpp			Very closely related to Caution movement.
-CautionRunAimFront	0x62fe8037	Edge		tpp			Very closely related to Caution movement. For example, is checked with (CautionWalkAimFront, CautionRun, CautionWalk, this hash)
-VehicleAntiPlayerAim	0x46dcd964	Node		tpp			IsVehicleNodeEventId and GetVehicleTurretCount with VehicleIdle, VehicleFire, VehicleAntiPlayerFire
-CautionStandFireCarrying	0x2d48b3a0	Node		tpp			IsGunAimTypeCombatNodeEventId with CautionStandIdleAim, CautionSquatIdleAim, CautionSquatFire, CautionStandFire, and CautionStandIdleAimCarrying
 	0xa9ad94e0	Node		tpp			Shares ConversationIdle dispatch and extensions. IsTakeHostageToNode places the soldier 1.56 m behind the partner facing the same direction. The partner has to be a hostage. Not used by any of the extracted TPP routes.
-FireMissile	0x253b39d1			tpp			Heli
-FireRocket	0x4f235d0b			tpp			Heli
-Aim	0x773ec435			tpp			Heli
-Eating	0x12d22784	Node	ssd	ssd			
-IdleSearch	0xab1c0c56	Node	ssd	ssd			
-Run	0x0d105150	Edge	ssd	ssd			
-Jump	0x8bcf42eb	Edge	ssd	ssd			
-HalfRun	0xcd3bb84c	Edge	ssd	ssd			
-Rotation	0xd5e6d6b0	Edge	ssd				
-MapParam	0x3c5db772	Node	ssd	ssd			
-ReturnPoint	0x76139c0e	Node	ssd	ssd			
-NormalMove	0x135d4fd0	Edge	ssd				
-NormalIdle	0x751b53b6	Node	ssd	ssd			
-NormalStandIdle	0x93679f9c	Node	ssd	ssd			
-CruiseIdle	0x424607e0	Node	ssd				
-CruiseMove1	0x934de072	Edge	ssd	ssd			
-CruiseMove2	0xd41393e1	Edge		ssd			
-CruiseMove3	0x4455d1b2	Edge		ssd			
-CautionMove1	0x1c87cbc1	Edge		ssd			
-CautionMove2	0xccc88fe5	Edge		ssd			
-CautionMove3	0x3c7dba08	Edge	ssd	ssd			
-Variation1	0x8c18f2c5	Node	ssd	ssd			
-Variation2	0xd564233a	Node	ssd	ssd			
-Variation3	0x31867c9c	Node	ssd	ssd			
-Variation4	0x4c188a70	Node	ssd	ssd			
